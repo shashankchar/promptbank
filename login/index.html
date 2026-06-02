@@ -37,9 +37,10 @@
     </section>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../supabase-config.js"></script>
   <script src="../auth.js"></script>
   <script>
-    // LOCAL DEMO ONLY
     const auth = window.PromptBankAuth;
     const form = document.getElementById("loginForm");
     const emailEl = document.getElementById("loginEmail");
@@ -76,7 +77,7 @@
       });
     });
 
-    form.addEventListener("submit", (event) => {
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       const validationError = validateForm();
       if (validationError) {
@@ -84,7 +85,7 @@
         return;
       }
       try {
-        auth.loginUser(emailEl.value, passwordEl.value);
+        await auth.loginUser(emailEl.value, passwordEl.value);
         auth.setPostLoginToast("Login successful! Try the Fashion Virtual Try-On now.");
         auth.goToDashboard();
       } catch (error) {

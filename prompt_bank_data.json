@@ -1,90 +1,5 @@
 [
   {
-    "id": "hero-ai-agent-design",
-    "title": "AI Agent Design Prompt",
-    "category": "AI Systems",
-    "folder": "AI Systems",
-    "tags": [],
-    "tagline": "Design practical AI agent architecture with tool-use, memory, and guardrails.",
-    "prompt": "You are an AI systems architect. Design an agent workflow for [use case].\n\nInclude role split, tools, memory strategy, failure handling, safety rules, and evaluation metrics.",
-    "images": [
-      "https://source.unsplash.com/1600x900/?artificial-intelligence,robot,future&sig=105"
-    ],
-    "mainImage": "https://source.unsplash.com/1600x900/?artificial-intelligence,robot,future&sig=105",
-    "featuredInSlider": true,
-    "versions": [],
-    "usageCount": 0,
-    "lastUsedAt": 0
-  },
-  {
-    "id": "hero-developer-productivity-stack",
-    "title": "Developer Productivity Prompt",
-    "category": "Code Learning",
-    "folder": "Code Learning",
-    "tags": [],
-    "tagline": "Plan a focused dev workflow for fast shipping and less context switching.",
-    "prompt": "Act as a senior engineering coach. Build my weekly developer productivity system for [project type].\n\nInclude coding blocks, bug triage method, test checklist, review workflow, and anti-burnout rules.",
-    "images": [
-      "https://source.unsplash.com/1600x900/?coding,developer,workspace&sig=104"
-    ],
-    "mainImage": "https://source.unsplash.com/1600x900/?coding,developer,workspace&sig=104",
-    "featuredInSlider": true,
-    "versions": [],
-    "usageCount": 0,
-    "lastUsedAt": 0
-  },
-  {
-    "id": "hero-fashion-lookbook-ai",
-    "title": "Fashion Lookbook Prompt",
-    "category": "Fashion",
-    "folder": "Fashion",
-    "tags": [],
-    "tagline": "Generate high-conversion lookbook prompts for trend-forward outfit collections.",
-    "prompt": "Act as a fashion creative director. Build a lookbook plan for [brand/style].\n\nInclude 10 look concepts, shot style, lighting mood, styling notes, and social caption prompts.",
-    "images": [
-      "https://source.unsplash.com/1600x900/?fashion,editorial,model&sig=103"
-    ],
-    "mainImage": "https://source.unsplash.com/1600x900/?fashion,editorial,model&sig=103",
-    "featuredInSlider": true,
-    "versions": [],
-    "usageCount": 0,
-    "lastUsedAt": 0
-  },
-  {
-    "id": "hero-cinematic-brand-story",
-    "title": "Cinematic Brand Story Prompt",
-    "category": "Marketing",
-    "folder": "Marketing",
-    "tags": [],
-    "tagline": "Design a premium brand narrative that feels visual, emotional, and memorable.",
-    "prompt": "You are a brand filmmaker. Create a cinematic brand story for [brand name].\n\nOutput: hook, tone board, 3-act script, visual cues, voice-over lines, and CTA variants for reels and ads.",
-    "images": [
-      "https://source.unsplash.com/1600x900/?cinematic,neon,city&sig=102"
-    ],
-    "mainImage": "https://source.unsplash.com/1600x900/?cinematic,neon,city&sig=102",
-    "featuredInSlider": true,
-    "versions": [],
-    "usageCount": 0,
-    "lastUsedAt": 0
-  },
-  {
-    "id": "hero-startup-launch-strategy",
-    "title": "Startup Launch Strategy Prompt",
-    "category": "Business Growth",
-    "folder": "Business Growth",
-    "tags": [],
-    "tagline": "Create a 30-day launch blueprint with channels, milestones, and risk controls.",
-    "prompt": "Act as a startup growth strategist. Build a 30-day launch plan for my product: [product name].\n\nInclude audience, positioning, channel plan, content calendar, budget split, KPI targets, and weekly review actions.",
-    "images": [
-      "https://source.unsplash.com/1600x900/?startup,team,meeting&sig=101"
-    ],
-    "mainImage": "https://source.unsplash.com/1600x900/?startup,team,meeting&sig=101",
-    "featuredInSlider": true,
-    "versions": [],
-    "usageCount": 0,
-    "lastUsedAt": 0
-  },
-  {
     "id": "one-day-problem-solving",
     "title": "One Day Problem Solving Prompt",
     "category": "Problem Solving",
@@ -101,7 +16,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "exam-preparation",
@@ -120,7 +37,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "short-film-script",
@@ -139,7 +58,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "app-feature-spec",
@@ -155,8 +76,10 @@
     "mainImage": "https://picsum.photos/seed/appA/520/900",
     "featuredInSlider": true,
     "versions": [],
-    "usageCount": 1,
-    "lastUsedAt": 1776751069061
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "seo-blog-outline",
@@ -173,7 +96,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "code-explainer-dry-run",
@@ -189,8 +114,10 @@
     "mainImage": "https://picsum.photos/seed/codeA/520/900",
     "featuredInSlider": true,
     "versions": [],
-    "usageCount": 1,
-    "lastUsedAt": 1776712984433
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "expert-learning-roadmap",
@@ -209,7 +136,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "cinematic-song-lyrics-generator",
@@ -227,7 +156,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "concept-identification-only-1",
@@ -244,7 +175,9 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
     "id": "deep-structured-topic-mastery",
@@ -261,23 +194,964 @@
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
   },
   {
-    "id": "concept-identification-only-2",
-    "title": "Concept Identification Only (Variant)",
-    "category": "Concept Logic",
-    "folder": "Concept Logic",
+    "id": "hero-startup-launch-strategy",
+    "title": "Startup Launch Strategy Prompt",
+    "category": "Business Growth",
+    "folder": "Business Growth",
     "tags": [],
-    "tagline": "Use this prompt when you only need concept selection and not full solution steps.",
-    "prompt": "Identify only the best matching concept from the list.\n\nNo solution.\nNo explanation steps.\nReturn concept name only.",
+    "tagline": "Create a 30-day launch blueprint with channels, milestones, and risk controls.",
+    "prompt": "Act as a startup growth strategist. Build a 30-day launch plan for my product: [product name].\n\nInclude audience, positioning, channel plan, content calendar, budget split, KPI targets, and weekly review actions.",
     "images": [
-      "https://picsum.photos/seed/filmA/520/900"
+      "https://source.unsplash.com/1600x900/?startup,team,meeting&sig=101"
     ],
-    "mainImage": "https://picsum.photos/seed/filmA/520/900",
+    "mainImage": "https://source.unsplash.com/1600x900/?startup,team,meeting&sig=101",
     "featuredInSlider": true,
     "versions": [],
     "usageCount": 0,
-    "lastUsedAt": 0
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
+  },
+  {
+    "id": "hero-cinematic-brand-story",
+    "title": "Cinematic Brand Story Prompt",
+    "category": "Marketing",
+    "folder": "Marketing",
+    "tags": [],
+    "tagline": "Design a premium brand narrative that feels visual, emotional, and memorable.",
+    "prompt": "You are a brand filmmaker. Create a cinematic brand story for [brand name].\n\nOutput: hook, tone board, 3-act script, visual cues, voice-over lines, and CTA variants for reels and ads.",
+    "images": [
+      "https://source.unsplash.com/1600x900/?cinematic,neon,city&sig=102"
+    ],
+    "mainImage": "https://source.unsplash.com/1600x900/?cinematic,neon,city&sig=102",
+    "featuredInSlider": true,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
+  },
+  {
+    "id": "hero-fashion-lookbook-ai",
+    "title": "Fashion Lookbook Prompt",
+    "category": "Fashion",
+    "folder": "Fashion",
+    "tags": [],
+    "tagline": "Generate high-conversion lookbook prompts for trend-forward outfit collections.",
+    "prompt": "Act as a fashion creative director. Build a lookbook plan for [brand/style].\n\nInclude 10 look concepts, shot style, lighting mood, styling notes, and social caption prompts.",
+    "images": [
+      "https://source.unsplash.com/1600x900/?fashion,editorial,model&sig=103"
+    ],
+    "mainImage": "https://source.unsplash.com/1600x900/?fashion,editorial,model&sig=103",
+    "featuredInSlider": true,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
+  },
+  {
+    "id": "hero-developer-productivity-stack",
+    "title": "Developer Productivity Prompt",
+    "category": "Code Learning",
+    "folder": "Code Learning",
+    "tags": [],
+    "tagline": "Plan a focused dev workflow for fast shipping and less context switching.",
+    "prompt": "Act as a senior engineering coach. Build my weekly developer productivity system for [project type].\n\nInclude coding blocks, bug triage method, test checklist, review workflow, and anti-burnout rules.",
+    "images": [
+      "https://source.unsplash.com/1600x900/?coding,developer,workspace&sig=104"
+    ],
+    "mainImage": "https://source.unsplash.com/1600x900/?coding,developer,workspace&sig=104",
+    "featuredInSlider": true,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
+  },
+  {
+    "id": "hero-ai-agent-design",
+    "title": "AI Agent Design Prompt",
+    "category": "AI Systems",
+    "folder": "AI Systems",
+    "tags": [],
+    "tagline": "Design practical AI agent architecture with tool-use, memory, and guardrails.",
+    "prompt": "You are an AI systems architect. Design an agent workflow for [use case].\n\nInclude role split, tools, memory strategy, failure handling, safety rules, and evaluation metrics.",
+    "images": [
+      "https://source.unsplash.com/1600x900/?artificial-intelligence,robot,future&sig=105"
+    ],
+    "mainImage": "https://source.unsplash.com/1600x900/?artificial-intelligence,robot,future&sig=105",
+    "featuredInSlider": true,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 0,
+    "testedModel": ""
+  },
+  {
+    "id": "fashion-selfie-dress-transfer",
+    "title": "Selfie To Dress Transfer Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "face-swap",
+      "outfit",
+      "realistic"
+    ],
+    "tagline": "Replace model face with user selfie while preserving exact outfit details.",
+    "prompt": "Use uploaded selfie as exact identity. Keep same face shape, skin tone, and hairline. Transfer exact dress from reference image including color, pattern, neckline, sleeves, texture, and accessories. Output photorealistic full-body shot with natural lighting and clean neck blending.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-runway-identity-lock",
+    "title": "Runway Identity Lock Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "runway",
+      "identity-preserve"
+    ],
+    "tagline": "Runway-style generation with strict face and garment consistency.",
+    "prompt": "Generate runway fashion photo. Face must exactly match selfie identity. Garment must exactly match reference outfit shape, texture, and color. Keep realistic body proportions, dramatic studio lighting, and premium campaign quality.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini Image"
+  },
+  {
+    "id": "fashion-ecommerce-flatlight",
+    "title": "Ecommerce Product-Look Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "ecommerce",
+      "catalog"
+    ],
+    "tagline": "Clean ecommerce style with true product color and fit.",
+    "prompt": "Create front-facing ecommerce model image using selfie face identity and reference garment. Maintain accurate fabric color, texture, and fit. Neutral background, balanced flat lighting, no artistic filters.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-streetwear-tryon",
+    "title": "Streetwear Try-On Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "streetwear",
+      "urban"
+    ],
+    "tagline": "Urban style output with exact outfit transfer and natural realism.",
+    "prompt": "Generate urban streetwear portrait. Use selfie as exact face identity. Transfer exact jacket, pants, footwear, and accessories from reference. Preserve logo positions and layering. Cinematic city background with realistic shadows.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Grok Imagine"
+  },
+  {
+    "id": "fashion-traditionalwear-transfer",
+    "title": "Traditional Wear Transfer Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "traditional",
+      "wedding"
+    ],
+    "tagline": "Traditional outfit transfer with embroidery and jewelry fidelity.",
+    "prompt": "Apply selfie identity to model wearing reference traditional outfit. Keep embroidery, jewelry placement, draping, and fabric details exactly consistent. Preserve realistic skin tone and facial geometry.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-golden-hour-portrait",
+    "title": "Golden Hour Fashion Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "outdoor",
+      "golden-hour"
+    ],
+    "tagline": "Outdoor photorealistic output with warm evening light.",
+    "prompt": "Create golden-hour outdoor fashion portrait. Keep selfie identity exact. Keep outfit from reference exact. Warm sunlight, soft edge shadows, high realism, no face warping.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini Image"
+  },
+  {
+    "id": "fashion-editorial-cover-shot",
+    "title": "Editorial Cover Shot Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "editorial",
+      "cover"
+    ],
+    "tagline": "Magazine editorial composition with identity and outfit lock.",
+    "prompt": "Generate high-fashion editorial cover image. Face identity from selfie must remain exact. Outfit and styling from reference must be exact. Add premium contrast, soft skin detail, and clean composition for magazine cover.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-sidepose-fabric-detail",
+    "title": "Side Pose Fabric Detail Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "side-pose",
+      "fabric-detail"
+    ],
+    "tagline": "Side-angle output emphasizing texture and stitching details.",
+    "prompt": "Create side-pose fashion image using selfie identity and reference outfit. Emphasize fabric folds, stitches, and seams. Keep exact outfit fit and accessory placement. Photorealistic output only.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Grok Imagine"
+  },
+  {
+    "id": "fashion-hijab-modest-tryon",
+    "title": "Modest Fashion Try-On Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "modest",
+      "hijab"
+    ],
+    "tagline": "Modest-wear prompt with respectful styling and realism.",
+    "prompt": "Generate modest fashion portrait with exact selfie identity and exact modest outfit reference. Keep headwear drape, fabric layering, and silhouette accurate. Natural face framing and realistic lighting.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-luxury-campaign",
+    "title": "Luxury Campaign Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "luxury",
+      "campaign"
+    ],
+    "tagline": "Premium ad-style generation for luxury fashion visuals.",
+    "prompt": "Create premium luxury fashion campaign visual with exact selfie identity and exact reference garment. Use elegant lighting, precise skin rendering, premium color grade, and realistic garment texture.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini Image"
+  },
+  {
+    "id": "fashion-fourpose-batch",
+    "title": "4-Pose Batch Try-On Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "batch",
+      "poses"
+    ],
+    "tagline": "Generate front, 3/4, side, and walk poses with same look.",
+    "prompt": "Generate four outputs using same selfie identity and same outfit reference: front pose, three-quarter pose, side pose, and walking pose. Keep outfit colors and fit identical in all outputs.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 1,
+    "lastUsedAt": 1777355161040,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-outfit-closeup-upperbody",
+    "title": "Upper Body Outfit Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "upper-body",
+      "beauty-fashion"
+    ],
+    "tagline": "Focused chest-up output for makeup + neckline styling.",
+    "prompt": "Create chest-up photorealistic portrait using selfie identity and upper garment details from reference. Preserve neckline pattern, jewelry, and makeup realism. Keep natural skin texture.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT Images"
+  },
+  {
+    "id": "fashion-colorway-alternatives",
+    "title": "Colorway Alternatives Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "variants",
+      "colorway"
+    ],
+    "tagline": "Generate controlled color variations while preserving fit.",
+    "prompt": "Using same selfie identity and same outfit structure, generate 3 colorway alternatives: original, neutral tone, and bold tone. Keep fabric texture and silhouette unchanged.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Grok Imagine"
+  },
+  {
+    "id": "fashion-lookbook-carousel-set",
+    "title": "Lookbook Carousel Set Prompt",
+    "category": "Fashion",
+    "folder": "Fashion Try-On",
+    "tags": [
+      "lookbook",
+      "social"
+    ],
+    "tagline": "Create social-ready multi-image lookbook sequence.",
+    "prompt": "Produce a 6-image lookbook set with exact selfie identity and exact outfit reference. Include close-up, full-body, movement, accessory detail, and back-angle shots. Maintain consistent face and outfit.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini Image"
+  },
+  {
+    "id": "app-prd-complete",
+    "title": "Complete PRD Prompt",
+    "category": "App Development",
+    "folder": "Product Specs",
+    "tags": [
+      "prd",
+      "requirements"
+    ],
+    "tagline": "Generate a full product requirement document fast.",
+    "prompt": "Act as a senior product manager and write a full PRD for [feature]. Include problem, scope, user stories, acceptance criteria, analytics, rollout, and risk plan.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "app-api-contract-design",
+    "title": "API Contract Design Prompt",
+    "category": "App Development",
+    "folder": "Backend",
+    "tags": [
+      "api",
+      "contract"
+    ],
+    "tagline": "Create API endpoints, payloads, errors, and validation rules.",
+    "prompt": "Design REST API contract for [feature]. Include endpoints, methods, request schema, response schema, status codes, validation rules, and sample payloads.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "app-db-schema-from-feature",
+    "title": "Feature To DB Schema Prompt",
+    "category": "App Development",
+    "folder": "Backend",
+    "tags": [
+      "database",
+      "schema"
+    ],
+    "tagline": "Translate app feature into normalized database tables.",
+    "prompt": "Given this feature [description], create database schema with tables, relationships, indexes, constraints, and migration plan.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "DeepSeek"
+  },
+  {
+    "id": "code-refactor-safe-plan",
+    "title": "Safe Refactor Plan Prompt",
+    "category": "Code Learning",
+    "folder": "Engineering",
+    "tags": [
+      "refactor",
+      "safety"
+    ],
+    "tagline": "Step-by-step refactor strategy with rollback points.",
+    "prompt": "Create a low-risk refactor plan for this module [module]. Include dependency map, sequencing, test strategy, rollback checkpoints, and definition of done.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "code-bug-rootcause-table",
+    "title": "Bug Root Cause Table Prompt",
+    "category": "Code Learning",
+    "folder": "Debugging",
+    "tags": [
+      "bug",
+      "debug"
+    ],
+    "tagline": "Generate root-cause matrix and fix recommendations.",
+    "prompt": "Analyze this bug report and produce: symptom table, likely root causes, reproduction steps, fix options, and verification checklist.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "DeepSeek"
+  },
+  {
+    "id": "code-unit-test-generator",
+    "title": "Unit Test Generator Prompt",
+    "category": "Code Learning",
+    "folder": "Testing",
+    "tags": [
+      "unit-test",
+      "coverage"
+    ],
+    "tagline": "Create practical tests for normal, edge, and failure paths.",
+    "prompt": "Generate unit tests for this function/class. Cover happy path, edge cases, invalid inputs, and error handling. Include mocks/stubs where needed.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "marketing-content-calendar-30day",
+    "title": "30-Day Content Calendar Prompt",
+    "category": "Marketing",
+    "folder": "Content Strategy",
+    "tags": [
+      "content",
+      "calendar"
+    ],
+    "tagline": "Build a 30-day social content plan with themes and CTA.",
+    "prompt": "Create a 30-day content calendar for [brand]. Include daily topic, format, hook, CTA, and success metric for each post.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "marketing-ad-copy-variants",
+    "title": "Ad Copy Variants Prompt",
+    "category": "Marketing",
+    "folder": "Ads",
+    "tags": [
+      "ads",
+      "copywriting"
+    ],
+    "tagline": "Generate multiple ad angles for testing campaigns.",
+    "prompt": "Write 12 ad copy variants for [product]. Include pain-point angle, aspiration angle, social proof angle, and urgency angle.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini"
+  },
+  {
+    "id": "marketing-landing-page-outline",
+    "title": "Landing Page Outline Prompt",
+    "category": "Marketing",
+    "folder": "Web Copy",
+    "tags": [
+      "landing-page",
+      "conversion"
+    ],
+    "tagline": "High-conversion section-by-section landing page structure.",
+    "prompt": "Create a conversion-focused landing page outline for [offer]. Include hero, benefits, proof, FAQs, objections, and CTA blocks.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "content-youtube-script-viral",
+    "title": "YouTube Script Prompt",
+    "category": "Content Writing",
+    "folder": "Video Content",
+    "tags": [
+      "youtube",
+      "script"
+    ],
+    "tagline": "Hook-driven YouTube script structure for engagement.",
+    "prompt": "Write a YouTube script for [topic] with hook in first 10 seconds, story arc, value points, retention loops, and strong CTA.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "content-linkedin-post-maker",
+    "title": "LinkedIn Post Builder Prompt",
+    "category": "Content Writing",
+    "folder": "Social Copy",
+    "tags": [
+      "linkedin",
+      "personal-brand"
+    ],
+    "tagline": "Professional thought-leadership posts with strong structure.",
+    "prompt": "Create 5 LinkedIn post drafts for [topic]. Use problem-insight-proof-CTA format and keep tone authoritative but simple.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "content-newsletter-edition",
+    "title": "Newsletter Edition Prompt",
+    "category": "Content Writing",
+    "folder": "Email",
+    "tags": [
+      "newsletter",
+      "email"
+    ],
+    "tagline": "Create weekly newsletter issue with summary and CTA.",
+    "prompt": "Write weekly newsletter edition for [audience]. Include intro note, key insights, 3 useful resources, and final CTA.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini"
+  },
+  {
+    "id": "education-subject-study-map",
+    "title": "Subject Study Map Prompt",
+    "category": "Education",
+    "folder": "Exam Prep",
+    "tags": [
+      "study",
+      "roadmap"
+    ],
+    "tagline": "Map any subject into clear unit-wise learning plan.",
+    "prompt": "Create a structured study map for [subject] with unit priorities, concept dependency order, revision cycles, and test checkpoints.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "education-quick-revision-sheet",
+    "title": "Quick Revision Sheet Prompt",
+    "category": "Education",
+    "folder": "Exam Prep",
+    "tags": [
+      "revision",
+      "summary"
+    ],
+    "tagline": "Generate concise revision notes with memory cues.",
+    "prompt": "Turn this chapter into quick revision sheet with formulas, keywords, memory triggers, and likely exam questions.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "DeepSeek"
+  },
+  {
+    "id": "education-oral-viva-practice",
+    "title": "Viva Practice Prompt",
+    "category": "Education",
+    "folder": "Interview Prep",
+    "tags": [
+      "viva",
+      "practice"
+    ],
+    "tagline": "Practice viva with layered technical questioning.",
+    "prompt": "Act as viva examiner. Ask 20 progressive questions on [topic], then provide ideal concise answers and follow-up counter questions.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "education-project-report-writer",
+    "title": "Project Report Writer Prompt",
+    "category": "Education",
+    "folder": "Academic Writing",
+    "tags": [
+      "report",
+      "college"
+    ],
+    "tagline": "Generate college-ready project report structure.",
+    "prompt": "Write project report for [project] including abstract, introduction, problem statement, methodology, implementation, results, and future scope.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "business-30day-growth-plan",
+    "title": "30-Day Growth Plan Prompt",
+    "category": "Business Growth",
+    "folder": "Strategy",
+    "tags": [
+      "growth",
+      "kpi"
+    ],
+    "tagline": "Short-term execution plan with KPI checkpoints.",
+    "prompt": "Create a 30-day growth plan for [business]. Include weekly goals, experiments, channels, KPI targets, and review cadence.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "business-sales-script-builder",
+    "title": "Sales Script Builder Prompt",
+    "category": "Business Growth",
+    "folder": "Sales",
+    "tags": [
+      "sales",
+      "closing"
+    ],
+    "tagline": "Create practical sales call scripts by funnel stage.",
+    "prompt": "Build sales scripts for discovery call, objection handling, follow-up, and close for [offer]. Keep tone consultative and confident.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini"
+  },
+  {
+    "id": "business-pricing-strategy",
+    "title": "Pricing Strategy Prompt",
+    "category": "Business Growth",
+    "folder": "Strategy",
+    "tags": [
+      "pricing",
+      "positioning"
+    ],
+    "tagline": "Design tiered pricing with value communication.",
+    "prompt": "Design pricing strategy for [product]. Include tier names, feature matrix, anchor pricing, discount boundaries, and positioning copy.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "productivity-deepwork-schedule",
+    "title": "Deep Work Schedule Prompt",
+    "category": "Problem Solving",
+    "folder": "Personal Productivity",
+    "tags": [
+      "focus",
+      "schedule"
+    ],
+    "tagline": "Build distraction-proof daily execution schedule.",
+    "prompt": "Create deep work schedule for my day with focus blocks, context switching limits, break rhythm, and shutdown checklist.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "productivity-decision-framework",
+    "title": "Decision Framework Prompt",
+    "category": "Problem Solving",
+    "folder": "Decision Making",
+    "tags": [
+      "decisions",
+      "framework"
+    ],
+    "tagline": "Compare options with weighted scoring and risk view.",
+    "prompt": "Help me decide between options A/B/C using weighted criteria, risk matrix, upside potential, and final recommendation.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "DeepSeek"
+  },
+  {
+    "id": "filmmaking-short-reel-concept",
+    "title": "Short Reel Concept Prompt",
+    "category": "Filmmaking",
+    "folder": "Video Production",
+    "tags": [
+      "reel",
+      "story"
+    ],
+    "tagline": "Generate short-form cinematic reel concepts quickly.",
+    "prompt": "Create 8 short cinematic reel concepts for [theme]. Each concept should include hook, scene idea, camera angle, and ending beat.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "filmmaking-shotlist-builder",
+    "title": "Shot List Builder Prompt",
+    "category": "Filmmaking",
+    "folder": "Video Production",
+    "tags": [
+      "shotlist",
+      "camera"
+    ],
+    "tagline": "Convert script into practical shot-by-shot list.",
+    "prompt": "Convert this script into production shot list with shot type, lens suggestion, movement, location notes, and continuity checks.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini"
+  },
+  {
+    "id": "ai-system-agent-evaluation",
+    "title": "AI Agent Evaluation Prompt",
+    "category": "AI Systems",
+    "folder": "AI Engineering",
+    "tags": [
+      "evaluation",
+      "agents"
+    ],
+    "tagline": "Design measurable eval suite for AI agent quality.",
+    "prompt": "Create evaluation framework for AI agent [use case] with task set, success metrics, failure modes, and benchmark scoring table.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "ai-system-rag-pipeline-design",
+    "title": "RAG Pipeline Design Prompt",
+    "category": "AI Systems",
+    "folder": "AI Engineering",
+    "tags": [
+      "rag",
+      "architecture"
+    ],
+    "tagline": "Architect retrieval + generation pipeline for reliability.",
+    "prompt": "Design robust RAG pipeline for [domain]. Include ingestion, chunking, retrieval strategy, reranking, prompt template, and guardrails.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "DeepSeek"
+  },
+  {
+    "id": "learning-mastery-90day-plan",
+    "title": "90-Day Mastery Plan Prompt",
+    "category": "Learning Mastery",
+    "folder": "Skill Growth",
+    "tags": [
+      "90day",
+      "mastery"
+    ],
+    "tagline": "Structured plan from basics to advanced execution.",
+    "prompt": "Build a 90-day mastery plan for [skill]. Include weekly objectives, project milestones, revision loops, and competency checkpoints.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
+  },
+  {
+    "id": "learning-mastery-teachback",
+    "title": "Teach-Back Learning Prompt",
+    "category": "Learning Mastery",
+    "folder": "Skill Growth",
+    "tags": [
+      "teach-back",
+      "retention"
+    ],
+    "tagline": "Improve retention by explaining concepts clearly.",
+    "prompt": "Teach me [topic], then ask me to explain it back. Evaluate my explanation, identify gaps, and give a tighter corrected explanation.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "Gemini"
+  },
+  {
+    "id": "concept-logic-question-classifier",
+    "title": "Question Concept Classifier Prompt",
+    "category": "Concept Logic",
+    "folder": "Reasoning",
+    "tags": [
+      "classification",
+      "concepts"
+    ],
+    "tagline": "Classify question by concept before solving.",
+    "prompt": "Given a question, classify the exact concept(s) involved and explain why those concepts apply in two lines.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "DeepSeek"
+  },
+  {
+    "id": "concept-logic-solution-planner",
+    "title": "Concept-Based Solution Planner Prompt",
+    "category": "Concept Logic",
+    "folder": "Reasoning",
+    "tags": [
+      "planner",
+      "problem-solving"
+    ],
+    "tagline": "Convert concept selection into step-wise plan.",
+    "prompt": "Given identified concepts, create a concise solution plan with logical steps, pitfalls, and verification checks without final numeric answer.",
+    "images": [],
+    "mainImage": "",
+    "featuredInSlider": false,
+    "versions": [],
+    "usageCount": 0,
+    "lastUsedAt": 0,
+    "updatedAt": 1777248000000,
+    "testedModel": "ChatGPT"
   }
 ]

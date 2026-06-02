@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -9,16 +9,25 @@
 <body>
   <div class="container">
     <header>
-      <p class="eyebrow">Prompt Streaming Library</p>
+      <p class="eyebrow">AI Result Discovery</p>
       <div class="title-row">
-        <h1>Prompts Bank</h1>
+        <h1>Prompt Bank</h1>
         <div class="title-tools">
           <p class="bridge-status" id="userSessionChip">Hi User</p>
           <p class="bridge-status" id="bridgeStatus">PromptTyper connection: checking...</p>
+          <a
+            class="hero-btn download-typer-btn"
+            id="downloadPromptTyperBtn"
+            href="https://github.com/shashankchar/pre-prompt_v7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Download PromptTyper
+          </a>
           <button class="hero-btn" id="logoutBtn" type="button">Logout</button>
         </div>
       </div>
-      <p class="welcome-banner" id="welcomeBanner">Welcome to Prompt Bank – Your Personal Fashion AI Studio</p>
+      <p class="welcome-banner" id="welcomeBanner">Welcome to Prompt Bank - Browse results first, copy the prompt behind them</p>
       <button class="hero-btn hidden" id="closeAdminBtn" type="button">Back to Home</button>
     </header>
 
@@ -38,8 +47,8 @@
           </div>
         </form>
         <p class="hero-kicker" id="heroKicker">Featured Prompt</p>
-        <h2 id="heroHeadline">Netflix-style AI prompt showcase</h2>
-        <p class="hero-description" id="heroDescription">Large cinematic posters, smooth sliding motion, and interactive prompt previews.</p>
+        <h2 id="heroHeadline">Discover AI results worth recreating</h2>
+        <p class="hero-description" id="heroDescription">A visual-first prompt library for fashion, cinematic, product, anime, architecture, fantasy, cars, and food ideas.</p>
         <div class="hero-actions">
           <button class="hero-btn hero-btn-primary" id="heroOpenBtn" type="button">Open Prompt</button>
           <button class="hero-btn" id="heroBrowseBtn" type="button">Browse Categories</button>
@@ -73,9 +82,17 @@
       <select id="tagFilter">
         <option value="">All tags</option>
       </select>
+      <label for="sortFilter">Sort</label>
+      <select id="sortFilter">
+        <option value="smart">Smart</option>
+        <option value="trending">Trending</option>
+        <option value="copied">Most Copied</option>
+        <option value="updated">Recently Updated</option>
+        <option value="az">Title A-Z</option>
+      </select>
     </section>
 
-    <section class="orange-box prompts-panel" id="promptsPanel" aria-label="Prompt list">
+    <section class="orange-box prompts-panel" id="promptsPanel" aria-label="Visual result feed">
       <div class="prompt-grid" id="promptGrid"></div>
     </section>
 
@@ -95,6 +112,7 @@
         <button class="action-btn action-btn-secondary" id="saveToPromptTyperBtn">Save to PromptTyper</button>
         <button class="action-btn" id="backBtn">Back to Prompts</button>
       </div>
+      <p class="admin-help">If PromptTyper is not installed, you can still use Copy Prompt and launch AI tools directly.</p>
 
       <h3 class="screenshots-title">Response Screenshot Samples</h3>
       <div class="screenshots-row" id="screenshotsRow"></div>
@@ -208,7 +226,11 @@
 
   <div class="toast hidden" id="appToast" role="status" aria-live="polite"></div>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase-config.js"></script>
   <script src="./auth.js"></script>
   <script src="./script.js"></script>
 </body>
 </html>
+
+

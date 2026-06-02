@@ -1,4 +1,4 @@
-const fallbackPromptData = [
+﻿const fallbackPromptData = [
   {
     id: "one-day-problem-solving",
     title: "One Day Problem Solving Prompt",
@@ -294,6 +294,482 @@ Include role split, tools, memory strategy, failure handling, safety rules, and 
   }
 ];
 
+const expansionPromptData = [
+  {
+    id: "fashion-selfie-dress-transfer",
+    title: "Selfie To Dress Transfer Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["face-swap", "outfit", "realistic"],
+    tagline: "Replace model face with user selfie while preserving exact outfit details.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Use uploaded selfie as exact identity. Keep same face shape, skin tone, and hairline. Transfer exact dress from reference image including color, pattern, neckline, sleeves, texture, and accessories. Output photorealistic full-body shot with natural lighting and clean neck blending."
+  },
+  {
+    id: "fashion-runway-identity-lock",
+    title: "Runway Identity Lock Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["runway", "identity-preserve"],
+    tagline: "Runway-style generation with strict face and garment consistency.",
+    testedModel: "Gemini Image",
+    updatedAt: 1777248000000,
+    prompt: "Generate runway fashion photo. Face must exactly match selfie identity. Garment must exactly match reference outfit shape, texture, and color. Keep realistic body proportions, dramatic studio lighting, and premium campaign quality."
+  },
+  {
+    id: "fashion-ecommerce-flatlight",
+    title: "Ecommerce Product-Look Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["ecommerce", "catalog"],
+    tagline: "Clean ecommerce style with true product color and fit.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Create front-facing ecommerce model image using selfie face identity and reference garment. Maintain accurate fabric color, texture, and fit. Neutral background, balanced flat lighting, no artistic filters."
+  },
+  {
+    id: "fashion-streetwear-tryon",
+    title: "Streetwear Try-On Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["streetwear", "urban"],
+    tagline: "Urban style output with exact outfit transfer and natural realism.",
+    testedModel: "Grok Imagine",
+    updatedAt: 1777248000000,
+    prompt: "Generate urban streetwear portrait. Use selfie as exact face identity. Transfer exact jacket, pants, footwear, and accessories from reference. Preserve logo positions and layering. Cinematic city background with realistic shadows."
+  },
+  {
+    id: "fashion-traditionalwear-transfer",
+    title: "Traditional Wear Transfer Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["traditional", "wedding"],
+    tagline: "Traditional outfit transfer with embroidery and jewelry fidelity.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Apply selfie identity to model wearing reference traditional outfit. Keep embroidery, jewelry placement, draping, and fabric details exactly consistent. Preserve realistic skin tone and facial geometry."
+  },
+  {
+    id: "fashion-golden-hour-portrait",
+    title: "Golden Hour Fashion Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["outdoor", "golden-hour"],
+    tagline: "Outdoor photorealistic output with warm evening light.",
+    testedModel: "Gemini Image",
+    updatedAt: 1777248000000,
+    prompt: "Create golden-hour outdoor fashion portrait. Keep selfie identity exact. Keep outfit from reference exact. Warm sunlight, soft edge shadows, high realism, no face warping."
+  },
+  {
+    id: "fashion-editorial-cover-shot",
+    title: "Editorial Cover Shot Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["editorial", "cover"],
+    tagline: "Magazine editorial composition with identity and outfit lock.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Generate high-fashion editorial cover image. Face identity from selfie must remain exact. Outfit and styling from reference must be exact. Add premium contrast, soft skin detail, and clean composition for magazine cover."
+  },
+  {
+    id: "fashion-sidepose-fabric-detail",
+    title: "Side Pose Fabric Detail Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["side-pose", "fabric-detail"],
+    tagline: "Side-angle output emphasizing texture and stitching details.",
+    testedModel: "Grok Imagine",
+    updatedAt: 1777248000000,
+    prompt: "Create side-pose fashion image using selfie identity and reference outfit. Emphasize fabric folds, stitches, and seams. Keep exact outfit fit and accessory placement. Photorealistic output only."
+  },
+  {
+    id: "fashion-hijab-modest-tryon",
+    title: "Modest Fashion Try-On Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["modest", "hijab"],
+    tagline: "Modest-wear prompt with respectful styling and realism.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Generate modest fashion portrait with exact selfie identity and exact modest outfit reference. Keep headwear drape, fabric layering, and silhouette accurate. Natural face framing and realistic lighting."
+  },
+  {
+    id: "fashion-luxury-campaign",
+    title: "Luxury Campaign Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["luxury", "campaign"],
+    tagline: "Premium ad-style generation for luxury fashion visuals.",
+    testedModel: "Gemini Image",
+    updatedAt: 1777248000000,
+    prompt: "Create premium luxury fashion campaign visual with exact selfie identity and exact reference garment. Use elegant lighting, precise skin rendering, premium color grade, and realistic garment texture."
+  },
+  {
+    id: "fashion-fourpose-batch",
+    title: "4-Pose Batch Try-On Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["batch", "poses"],
+    tagline: "Generate front, 3/4, side, and walk poses with same look.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Generate four outputs using same selfie identity and same outfit reference: front pose, three-quarter pose, side pose, and walking pose. Keep outfit colors and fit identical in all outputs."
+  },
+  {
+    id: "fashion-outfit-closeup-upperbody",
+    title: "Upper Body Outfit Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["upper-body", "beauty-fashion"],
+    tagline: "Focused chest-up output for makeup + neckline styling.",
+    testedModel: "ChatGPT Images",
+    updatedAt: 1777248000000,
+    prompt: "Create chest-up photorealistic portrait using selfie identity and upper garment details from reference. Preserve neckline pattern, jewelry, and makeup realism. Keep natural skin texture."
+  },
+  {
+    id: "fashion-colorway-alternatives",
+    title: "Colorway Alternatives Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["variants", "colorway"],
+    tagline: "Generate controlled color variations while preserving fit.",
+    testedModel: "Grok Imagine",
+    updatedAt: 1777248000000,
+    prompt: "Using same selfie identity and same outfit structure, generate 3 colorway alternatives: original, neutral tone, and bold tone. Keep fabric texture and silhouette unchanged."
+  },
+  {
+    id: "fashion-lookbook-carousel-set",
+    title: "Lookbook Carousel Set Prompt",
+    category: "Fashion",
+    folder: "Fashion Try-On",
+    tags: ["lookbook", "social"],
+    tagline: "Create social-ready multi-image lookbook sequence.",
+    testedModel: "Gemini Image",
+    updatedAt: 1777248000000,
+    prompt: "Produce a 6-image lookbook set with exact selfie identity and exact outfit reference. Include close-up, full-body, movement, accessory detail, and back-angle shots. Maintain consistent face and outfit."
+  },
+  {
+    id: "app-prd-complete",
+    title: "Complete PRD Prompt",
+    category: "App Development",
+    folder: "Product Specs",
+    tags: ["prd", "requirements"],
+    tagline: "Generate a full product requirement document fast.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Act as a senior product manager and write a full PRD for [feature]. Include problem, scope, user stories, acceptance criteria, analytics, rollout, and risk plan."
+  },
+  {
+    id: "app-api-contract-design",
+    title: "API Contract Design Prompt",
+    category: "App Development",
+    folder: "Backend",
+    tags: ["api", "contract"],
+    tagline: "Create API endpoints, payloads, errors, and validation rules.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Design REST API contract for [feature]. Include endpoints, methods, request schema, response schema, status codes, validation rules, and sample payloads."
+  },
+  {
+    id: "app-db-schema-from-feature",
+    title: "Feature To DB Schema Prompt",
+    category: "App Development",
+    folder: "Backend",
+    tags: ["database", "schema"],
+    tagline: "Translate app feature into normalized database tables.",
+    testedModel: "DeepSeek",
+    updatedAt: 1777248000000,
+    prompt: "Given this feature [description], create database schema with tables, relationships, indexes, constraints, and migration plan."
+  },
+  {
+    id: "code-refactor-safe-plan",
+    title: "Safe Refactor Plan Prompt",
+    category: "Code Learning",
+    folder: "Engineering",
+    tags: ["refactor", "safety"],
+    tagline: "Step-by-step refactor strategy with rollback points.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create a low-risk refactor plan for this module [module]. Include dependency map, sequencing, test strategy, rollback checkpoints, and definition of done."
+  },
+  {
+    id: "code-bug-rootcause-table",
+    title: "Bug Root Cause Table Prompt",
+    category: "Code Learning",
+    folder: "Debugging",
+    tags: ["bug", "debug"],
+    tagline: "Generate root-cause matrix and fix recommendations.",
+    testedModel: "DeepSeek",
+    updatedAt: 1777248000000,
+    prompt: "Analyze this bug report and produce: symptom table, likely root causes, reproduction steps, fix options, and verification checklist."
+  },
+  {
+    id: "code-unit-test-generator",
+    title: "Unit Test Generator Prompt",
+    category: "Code Learning",
+    folder: "Testing",
+    tags: ["unit-test", "coverage"],
+    tagline: "Create practical tests for normal, edge, and failure paths.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Generate unit tests for this function/class. Cover happy path, edge cases, invalid inputs, and error handling. Include mocks/stubs where needed."
+  },
+  {
+    id: "marketing-content-calendar-30day",
+    title: "30-Day Content Calendar Prompt",
+    category: "Marketing",
+    folder: "Content Strategy",
+    tags: ["content", "calendar"],
+    tagline: "Build a 30-day social content plan with themes and CTA.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create a 30-day content calendar for [brand]. Include daily topic, format, hook, CTA, and success metric for each post."
+  },
+  {
+    id: "marketing-ad-copy-variants",
+    title: "Ad Copy Variants Prompt",
+    category: "Marketing",
+    folder: "Ads",
+    tags: ["ads", "copywriting"],
+    tagline: "Generate multiple ad angles for testing campaigns.",
+    testedModel: "Gemini",
+    updatedAt: 1777248000000,
+    prompt: "Write 12 ad copy variants for [product]. Include pain-point angle, aspiration angle, social proof angle, and urgency angle."
+  },
+  {
+    id: "marketing-landing-page-outline",
+    title: "Landing Page Outline Prompt",
+    category: "Marketing",
+    folder: "Web Copy",
+    tags: ["landing-page", "conversion"],
+    tagline: "High-conversion section-by-section landing page structure.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create a conversion-focused landing page outline for [offer]. Include hero, benefits, proof, FAQs, objections, and CTA blocks."
+  },
+  {
+    id: "content-youtube-script-viral",
+    title: "YouTube Script Prompt",
+    category: "Content Writing",
+    folder: "Video Content",
+    tags: ["youtube", "script"],
+    tagline: "Hook-driven YouTube script structure for engagement.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Write a YouTube script for [topic] with hook in first 10 seconds, story arc, value points, retention loops, and strong CTA."
+  },
+  {
+    id: "content-linkedin-post-maker",
+    title: "LinkedIn Post Builder Prompt",
+    category: "Content Writing",
+    folder: "Social Copy",
+    tags: ["linkedin", "personal-brand"],
+    tagline: "Professional thought-leadership posts with strong structure.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create 5 LinkedIn post drafts for [topic]. Use problem-insight-proof-CTA format and keep tone authoritative but simple."
+  },
+  {
+    id: "content-newsletter-edition",
+    title: "Newsletter Edition Prompt",
+    category: "Content Writing",
+    folder: "Email",
+    tags: ["newsletter", "email"],
+    tagline: "Create weekly newsletter issue with summary and CTA.",
+    testedModel: "Gemini",
+    updatedAt: 1777248000000,
+    prompt: "Write weekly newsletter edition for [audience]. Include intro note, key insights, 3 useful resources, and final CTA."
+  },
+  {
+    id: "education-subject-study-map",
+    title: "Subject Study Map Prompt",
+    category: "Education",
+    folder: "Exam Prep",
+    tags: ["study", "roadmap"],
+    tagline: "Map any subject into clear unit-wise learning plan.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create a structured study map for [subject] with unit priorities, concept dependency order, revision cycles, and test checkpoints."
+  },
+  {
+    id: "education-quick-revision-sheet",
+    title: "Quick Revision Sheet Prompt",
+    category: "Education",
+    folder: "Exam Prep",
+    tags: ["revision", "summary"],
+    tagline: "Generate concise revision notes with memory cues.",
+    testedModel: "DeepSeek",
+    updatedAt: 1777248000000,
+    prompt: "Turn this chapter into quick revision sheet with formulas, keywords, memory triggers, and likely exam questions."
+  },
+  {
+    id: "education-oral-viva-practice",
+    title: "Viva Practice Prompt",
+    category: "Education",
+    folder: "Interview Prep",
+    tags: ["viva", "practice"],
+    tagline: "Practice viva with layered technical questioning.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Act as viva examiner. Ask 20 progressive questions on [topic], then provide ideal concise answers and follow-up counter questions."
+  },
+  {
+    id: "education-project-report-writer",
+    title: "Project Report Writer Prompt",
+    category: "Education",
+    folder: "Academic Writing",
+    tags: ["report", "college"],
+    tagline: "Generate college-ready project report structure.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Write project report for [project] including abstract, introduction, problem statement, methodology, implementation, results, and future scope."
+  },
+  {
+    id: "business-30day-growth-plan",
+    title: "30-Day Growth Plan Prompt",
+    category: "Business Growth",
+    folder: "Strategy",
+    tags: ["growth", "kpi"],
+    tagline: "Short-term execution plan with KPI checkpoints.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create a 30-day growth plan for [business]. Include weekly goals, experiments, channels, KPI targets, and review cadence."
+  },
+  {
+    id: "business-sales-script-builder",
+    title: "Sales Script Builder Prompt",
+    category: "Business Growth",
+    folder: "Sales",
+    tags: ["sales", "closing"],
+    tagline: "Create practical sales call scripts by funnel stage.",
+    testedModel: "Gemini",
+    updatedAt: 1777248000000,
+    prompt: "Build sales scripts for discovery call, objection handling, follow-up, and close for [offer]. Keep tone consultative and confident."
+  },
+  {
+    id: "business-pricing-strategy",
+    title: "Pricing Strategy Prompt",
+    category: "Business Growth",
+    folder: "Strategy",
+    tags: ["pricing", "positioning"],
+    tagline: "Design tiered pricing with value communication.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Design pricing strategy for [product]. Include tier names, feature matrix, anchor pricing, discount boundaries, and positioning copy."
+  },
+  {
+    id: "productivity-deepwork-schedule",
+    title: "Deep Work Schedule Prompt",
+    category: "Problem Solving",
+    folder: "Personal Productivity",
+    tags: ["focus", "schedule"],
+    tagline: "Build distraction-proof daily execution schedule.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create deep work schedule for my day with focus blocks, context switching limits, break rhythm, and shutdown checklist."
+  },
+  {
+    id: "productivity-decision-framework",
+    title: "Decision Framework Prompt",
+    category: "Problem Solving",
+    folder: "Decision Making",
+    tags: ["decisions", "framework"],
+    tagline: "Compare options with weighted scoring and risk view.",
+    testedModel: "DeepSeek",
+    updatedAt: 1777248000000,
+    prompt: "Help me decide between options A/B/C using weighted criteria, risk matrix, upside potential, and final recommendation."
+  },
+  {
+    id: "filmmaking-short-reel-concept",
+    title: "Short Reel Concept Prompt",
+    category: "Filmmaking",
+    folder: "Video Production",
+    tags: ["reel", "story"],
+    tagline: "Generate short-form cinematic reel concepts quickly.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create 8 short cinematic reel concepts for [theme]. Each concept should include hook, scene idea, camera angle, and ending beat."
+  },
+  {
+    id: "filmmaking-shotlist-builder",
+    title: "Shot List Builder Prompt",
+    category: "Filmmaking",
+    folder: "Video Production",
+    tags: ["shotlist", "camera"],
+    tagline: "Convert script into practical shot-by-shot list.",
+    testedModel: "Gemini",
+    updatedAt: 1777248000000,
+    prompt: "Convert this script into production shot list with shot type, lens suggestion, movement, location notes, and continuity checks."
+  },
+  {
+    id: "ai-system-agent-evaluation",
+    title: "AI Agent Evaluation Prompt",
+    category: "AI Systems",
+    folder: "AI Engineering",
+    tags: ["evaluation", "agents"],
+    tagline: "Design measurable eval suite for AI agent quality.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Create evaluation framework for AI agent [use case] with task set, success metrics, failure modes, and benchmark scoring table."
+  },
+  {
+    id: "ai-system-rag-pipeline-design",
+    title: "RAG Pipeline Design Prompt",
+    category: "AI Systems",
+    folder: "AI Engineering",
+    tags: ["rag", "architecture"],
+    tagline: "Architect retrieval + generation pipeline for reliability.",
+    testedModel: "DeepSeek",
+    updatedAt: 1777248000000,
+    prompt: "Design robust RAG pipeline for [domain]. Include ingestion, chunking, retrieval strategy, reranking, prompt template, and guardrails."
+  },
+  {
+    id: "learning-mastery-90day-plan",
+    title: "90-Day Mastery Plan Prompt",
+    category: "Learning Mastery",
+    folder: "Skill Growth",
+    tags: ["90day", "mastery"],
+    tagline: "Structured plan from basics to advanced execution.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Build a 90-day mastery plan for [skill]. Include weekly objectives, project milestones, revision loops, and competency checkpoints."
+  },
+  {
+    id: "learning-mastery-teachback",
+    title: "Teach-Back Learning Prompt",
+    category: "Learning Mastery",
+    folder: "Skill Growth",
+    tags: ["teach-back", "retention"],
+    tagline: "Improve retention by explaining concepts clearly.",
+    testedModel: "Gemini",
+    updatedAt: 1777248000000,
+    prompt: "Teach me [topic], then ask me to explain it back. Evaluate my explanation, identify gaps, and give a tighter corrected explanation."
+  },
+  {
+    id: "concept-logic-question-classifier",
+    title: "Question Concept Classifier Prompt",
+    category: "Concept Logic",
+    folder: "Reasoning",
+    tags: ["classification", "concepts"],
+    tagline: "Classify question by concept before solving.",
+    testedModel: "DeepSeek",
+    updatedAt: 1777248000000,
+    prompt: "Given a question, classify the exact concept(s) involved and explain why those concepts apply in two lines."
+  },
+  {
+    id: "concept-logic-solution-planner",
+    title: "Concept-Based Solution Planner Prompt",
+    category: "Concept Logic",
+    folder: "Reasoning",
+    tags: ["planner", "problem-solving"],
+    tagline: "Convert concept selection into step-wise plan.",
+    testedModel: "ChatGPT",
+    updatedAt: 1777248000000,
+    prompt: "Given identified concepts, create a concise solution plan with logical steps, pitfalls, and verification checks without final numeric answer."
+  }
+];
+
 const categoriesEl = document.getElementById("categories");
 const categoriesTitleEl = document.getElementById("categoriesTitle");
 const quickFiltersEl = document.getElementById("quickFilters");
@@ -321,6 +797,7 @@ const searchInputEl = document.getElementById("searchInput");
 const searchClearBtn = document.getElementById("searchClearBtn");
 const folderFilterEl = document.getElementById("folderFilter");
 const tagFilterEl = document.getElementById("tagFilter");
+const sortFilterEl = document.getElementById("sortFilter");
 const heroTrackEl = document.getElementById("heroTrack");
 const heroDotsEl = document.getElementById("heroDots");
 const heroKickerEl = document.getElementById("heroKicker");
@@ -382,6 +859,7 @@ let activeQuickFilter = "all";
 let promptMeta = {};
 let activeFolderFilter = "";
 let activeTagFilter = "";
+let activeSortFilter = "smart";
 let selectedPromptIndex = -1;
 let pendingVariableSubmission = null;
 let pendingPlaygroundPrompt = null;
@@ -392,7 +870,10 @@ let currentSessionUser = null;
 const promptMetaStorageKey = "prompt_bank_meta_v1";
 const aiLaunchersStorageKey = "prompt_bank_ai_launchers_v1";
 const promptLibraryCacheKey = "prompt_bank_library_cache_v2";
+const promptCatalogVersionKey = "prompt_bank_catalog_version_v1";
+const promptCatalogVersion = "2026-04-27-v1";
 const heroSliderEnabled = true;
+const promptImageBucket = window.PROMPT_BANK_SUPABASE?.promptImageBucket || "prompt-images";
 const defaultAiLaunchers = [
   {
     id: "chatgpt",
@@ -442,6 +923,36 @@ const defaultAiLaunchers = [
 ];
 const netTimeoutMs = 12000;
 const maxImageUploadBytes = 8 * 1024 * 1024;
+const visualCategories = [
+  "Fashion",
+  "Anime",
+  "Cinematic",
+  "Product Photography",
+  "Architecture",
+  "Fantasy",
+  "Cars",
+  "Food"
+];
+
+function inferVisualCategory(item) {
+  const category = String(item?.category || "").trim();
+  if (visualCategories.includes(category)) return category;
+  const text = [item?.title, item?.category, item?.folder, item?.tagline, (item?.tags || []).join(" "), item?.prompt]
+    .join(" ")
+    .toLowerCase();
+  if (/anime|manga|character|toon/.test(text)) return "Anime";
+  if (/product|ecommerce|catalog|brand|packshot|ad copy|landing page/.test(text)) return "Product Photography";
+  if (/architecture|interior|building|space|room/.test(text)) return "Architecture";
+  if (/fantasy|magic|myth|dragon|surreal/.test(text)) return "Fantasy";
+  if (/car|automotive|vehicle|bike/.test(text)) return "Cars";
+  if (/food|restaurant|recipe|dish|drink/.test(text)) return "Food";
+  if (/fashion|outfit|dress|wear|runway|lookbook|portrait|model|style/.test(text)) return "Fashion";
+  return "Cinematic";
+}
+
+function getResultImage(item) {
+  return item.resultImage || item.mainImage || item.heroImage || item.image || item.images?.[0] || "";
+}
 
 function showToast(message) {
   if (!appToastEl || !message) return;
@@ -464,8 +975,23 @@ function applySessionUi(user) {
     welcomeBannerEl.textContent = "Welcome to Prompt Bank - Your Personal Fashion AI Studio";
   }
   if (openAdminBtn) {
-    openAdminBtn.classList.toggle("hidden", String(user.role || "user") !== "admin");
+    openAdminBtn.classList.remove("hidden");
+    openAdminBtn.textContent = "Add Prompt";
   }
+}
+
+function getCloudClient() {
+  return window.PromptBankAuth?.getSupabaseClient?.() || null;
+}
+
+function isCloudEnabled() {
+  return Boolean(getCloudClient());
+}
+
+function canManagePrompt(item) {
+  if (!currentSessionUser || !item) return false;
+  if (String(currentSessionUser.role || "user") === "admin") return true;
+  return String(item.creatorId || "") === String(currentSessionUser.id || "");
 }
 
 function slugify(value) {
@@ -492,30 +1018,51 @@ function normalizePrompt(item, index) {
   const category = String(item.category || "General").trim() || "General";
   const folder = String(item.folder || category || "General").trim() || "General";
   const tags = parseTagList(item.tags);
-  const tagline = String(item.tagline || "").trim();
+  const tagline = String(item.tagline || item.description || "").trim();
   const id = String(item.id || slugify(title) || `prompt-${index + 1}`);
-  const mainImage = String(item.mainImage || item.heroImage || item.image || item.images?.[0] || "").trim();
+  const resultImage = String(getResultImage(item)).trim();
+  const mainImage = resultImage;
   const images = Array.isArray(item.images)
     ? item.images.filter((image) => typeof image === "string" && image.trim())
     : [];
-  if (mainImage && !images.includes(mainImage)) {
-    images.unshift(mainImage);
+  if (resultImage && !images.includes(resultImage)) {
+    images.unshift(resultImage);
   }
+  const normalizedSeed = { ...item, title, category, folder, tags, tagline, prompt };
+  const visualCategory = String(item.visualCategory || inferVisualCategory(normalizedSeed)).trim();
+  const model = String(item.model || item.testedModel || "AI Image Model").trim();
+  const aspectRatio = String(item.aspectRatio || (visualCategory === "Cinematic" ? "16:9" : "4:5")).trim();
+  const copyCount = Number(item.copyCount ?? item.usageCount ?? 0);
+  const creatorId = String(item.creatorId || item.creator_id || item.userId || "").trim();
+  const creatorName = String(item.creatorName || item.creator_name || item.author || "Prompt Bank").trim();
+  const creatorEmail = String(item.creatorEmail || item.creator_email || "").trim();
+  const createdAt = Number(item.createdAt || item.created_at ? Date.parse(item.createdAt || item.created_at) || item.createdAt : 0);
 
   return {
     id,
     title,
     category,
+    visualCategory,
     folder,
     tags,
     tagline,
     prompt,
     images,
+    resultImage,
     mainImage,
+    model,
+    aspectRatio,
+    creatorId,
+    creatorName,
+    creatorEmail,
+    createdAt,
     featuredInSlider: Boolean(item.featuredInSlider ?? item.featured ?? mainImage),
     versions: Array.isArray(item.versions) ? item.versions.slice(0, 5) : [],
-    usageCount: Number(item.usageCount || 0),
+    usageCount: Number(item.usageCount || copyCount || 0),
+    copyCount,
     lastUsedAt: Number(item.lastUsedAt || 0),
+    updatedAt: Number(item.updatedAt || 0),
+    testedModel: model,
   };
 }
 
@@ -813,7 +1360,7 @@ function getPromptMeta(id) {
 }
 
 function getCategories() {
-  return [...new Set(promptData.map((item) => item.category).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  return visualCategories;
 }
 
 function getFolders() {
@@ -828,7 +1375,7 @@ function getDisplayImages(item) {
   if (item.images.length) {
     return item.images;
   }
-  return item.mainImage ? [item.mainImage] : [];
+  return item.resultImage || item.mainImage ? [item.resultImage || item.mainImage] : [];
 }
 
 function getFeaturedPrompts() {
@@ -852,13 +1399,18 @@ function renderCategories() {
   });
 }
 
-function renderPromptList() {
-  promptGridEl.innerHTML = "";
-  const fashionMode = String(selectedCategory || "").trim().toLowerCase() === "fashion";
-  promptGridEl.classList.toggle("fashion-grid", fashionMode);
+function getPromptTrendScore(item) {
+  const meta = getPromptMeta(item.id);
+  const now = Date.now();
+  const recentWindowMs = 1000 * 60 * 60 * 24 * 7;
+  const recentBoost = item.lastUsedAt && now - item.lastUsedAt <= recentWindowMs ? 3 : 0;
+  return Number(item.copyCount || item.usageCount || 0) + (meta.favorite ? 5 : 0) + (meta.pinned ? 4 : 0) + recentBoost;
+}
+
+function getFilteredPrompts() {
   const loweredQuery = searchQuery.trim().toLowerCase();
   let visiblePrompts = promptData.filter((item) => {
-    const categoryMatch = selectedCategory === "All" || item.category === selectedCategory;
+    const categoryMatch = selectedCategory === "All" || item.category === selectedCategory || item.visualCategory === selectedCategory;
     if (!categoryMatch) return false;
     const folderMatch = !activeFolderFilter || (item.folder || item.category) === activeFolderFilter;
     if (!folderMatch) return false;
@@ -869,9 +1421,11 @@ function renderPromptList() {
     const haystack = [
       item.title,
       item.folder,
+      item.visualCategory,
       (item.tags || []).join(" "),
       item.category,
       item.tagline,
+      item.model,
       item.prompt
     ].join(" ").toLowerCase();
     return haystack.includes(loweredQuery);
@@ -885,16 +1439,170 @@ function renderPromptList() {
     visiblePrompts = visiblePrompts.filter((item) => getPromptMeta(item.id).lastOpenedAt > 0);
   }
 
-  visiblePrompts = [...visiblePrompts].sort((a, b) => {
+  return [...visiblePrompts].sort((a, b) => {
     const aMeta = getPromptMeta(a.id);
     const bMeta = getPromptMeta(b.id);
+    const aTrend = getPromptTrendScore(a);
+    const bTrend = getPromptTrendScore(b);
+
+    if (activeSortFilter === "trending") {
+      return bTrend - aTrend || a.title.localeCompare(b.title);
+    }
+    if (activeSortFilter === "copied") {
+      return Number(b.copyCount || b.usageCount || 0) - Number(a.copyCount || a.usageCount || 0) || a.title.localeCompare(b.title);
+    }
+    if (activeSortFilter === "updated") {
+      return Number(b.updatedAt || b.lastUsedAt || 0) - Number(a.updatedAt || a.lastUsedAt || 0) || a.title.localeCompare(b.title);
+    }
+    if (activeSortFilter === "az") {
+      return a.title.localeCompare(b.title);
+    }
     if (activeQuickFilter === "recent") {
       return bMeta.lastOpenedAt - aMeta.lastOpenedAt;
     }
     if (aMeta.pinned !== bMeta.pinned) return aMeta.pinned ? -1 : 1;
     if (aMeta.favorite !== bMeta.favorite) return aMeta.favorite ? -1 : 1;
-    return a.title.localeCompare(b.title);
+    return bTrend - aTrend || a.title.localeCompare(b.title);
   });
+}
+
+function buildCardMarkers(item, meta) {
+  const markers = [];
+  if (meta.pinned) markers.push("PINNED");
+  if (meta.favorite) markers.push("STARRED");
+  if (item.folder) markers.push(`FOLDER: ${item.folder}`);
+  if (item.tags?.length) markers.push(`TAGS: ${item.tags.join(", ")}`);
+  if (item.testedModel) markers.push(`TESTED: ${item.testedModel}`);
+  markers.push(`USED: ${item.usageCount || item.copyCount || 0}`);
+  if (item.lastUsedAt) markers.push(`LAST USED: ${new Date(item.lastUsedAt).toLocaleString()}`);
+  if (item.updatedAt) markers.push(`UPDATED: ${new Date(item.updatedAt).toLocaleDateString()}`);
+  return markers;
+}
+
+function createResultCard(item, index) {
+  const card = document.createElement("article");
+  const meta = getPromptMeta(item.id);
+  const displayImage = getDisplayImages(item)[0] || createFallbackPoster(item.category, item.title);
+  const isFashion = String(item.category || "").trim().toLowerCase() === "fashion";
+  card.className = "result-card merged-card" + (isFashion ? " fashion-result-card" : "");
+  card.setAttribute("data-prompt-index", String(index));
+  card.classList.toggle("is-selected", selectedPromptIndex === index);
+  card.tabIndex = 0;
+
+  const imageWrap = document.createElement("button");
+  imageWrap.className = "result-card-media";
+  imageWrap.type = "button";
+  imageWrap.addEventListener("click", () => showPromptDetails(item.id));
+
+  const image = document.createElement("img");
+  image.src = displayImage;
+  image.alt = `${item.title} generated result`;
+  image.loading = "lazy";
+  imageWrap.appendChild(image);
+
+  const overlay = document.createElement("div");
+  overlay.className = "result-card-overlay";
+
+  const category = document.createElement("span");
+  category.className = "result-chip";
+  category.textContent = item.category || item.visualCategory || "Prompt";
+
+  const starBtn = document.createElement("button");
+  starBtn.type = "button";
+  starBtn.className = "result-save";
+  starBtn.textContent = meta.favorite ? "★ Saved" : "☆ Save";
+  starBtn.addEventListener("click", (event) => {
+    event.stopPropagation();
+    meta.favorite = !meta.favorite;
+    savePromptMeta();
+    renderPromptList();
+  });
+
+  overlay.appendChild(category);
+  overlay.appendChild(starBtn);
+  imageWrap.appendChild(overlay);
+
+  const body = document.createElement("div");
+  body.className = "result-card-body";
+
+  const titleRow = document.createElement("div");
+  titleRow.className = "result-card-title-row";
+
+  const title = document.createElement("h4");
+  title.textContent = item.title;
+
+  const star = document.createElement("span");
+  star.className = "prompt-card-star";
+  star.textContent = meta.favorite ? "★" : "☆";
+
+  titleRow.appendChild(title);
+  titleRow.appendChild(star);
+
+  const text = document.createElement("p");
+  text.textContent = item.tagline || (isFashion ? "Tap and try this fashion prompt." : "Open the result to copy the prompt behind it.");
+
+  const metaLine = document.createElement("span");
+  metaLine.className = "result-card-meta card-meta";
+  metaLine.textContent = buildCardMarkers(item, meta).join(" | ");
+
+  const stats = document.createElement("div");
+  stats.className = "result-card-stats";
+  const statValues = [
+    item.testedModel || item.model || "AI model",
+    item.creatorName ? `By ${item.creatorName}` : "",
+    item.aspectRatio,
+    `${item.usageCount || item.copyCount || 0} uses`
+  ].filter(Boolean);
+  statValues.forEach((value) => {
+    const chip = document.createElement("span");
+    chip.textContent = value;
+    stats.appendChild(chip);
+  });
+
+  const actions = document.createElement("div");
+  actions.className = "result-card-actions prompt-card-actions";
+
+  const openBtn = document.createElement("button");
+  openBtn.type = "button";
+  openBtn.className = "action-btn action-btn-secondary";
+  openBtn.textContent = isFashion ? "View Details" : "Open";
+  openBtn.addEventListener("click", () => showPromptDetails(item.id));
+
+  const testBtn = document.createElement("button");
+  testBtn.type = "button";
+  testBtn.className = "action-btn action-btn-secondary";
+  testBtn.textContent = "Test Prompt";
+  testBtn.addEventListener("click", () => openTestModal(item));
+
+  const sendBtn = document.createElement("button");
+  sendBtn.type = "button";
+  sendBtn.className = "action-btn";
+  sendBtn.textContent = isFashion ? "Try Look Prompt" : "Send";
+  sendBtn.addEventListener("click", () => handlePromptSend(item.title, item.prompt));
+
+  actions.appendChild(openBtn);
+  actions.appendChild(testBtn);
+  actions.appendChild(sendBtn);
+
+  body.appendChild(titleRow);
+  body.appendChild(text);
+  body.appendChild(metaLine);
+  body.appendChild(stats);
+  body.appendChild(actions);
+  card.appendChild(imageWrap);
+  card.appendChild(body);
+
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") showPromptDetails(item.id);
+  });
+
+  return card;
+}
+function renderPromptList() {
+  promptGridEl.innerHTML = "";
+  promptGridEl.classList.remove("fashion-grid");
+  promptGridEl.classList.add("visual-masonry");
+  const visiblePrompts = getFilteredPrompts();
   renderedPromptIds = visiblePrompts.map((item) => item.id);
 
   selectedPromptIndex = visiblePrompts.length ? Math.min(selectedPromptIndex, visiblePrompts.length - 1) : -1;
@@ -903,143 +1611,79 @@ function renderPromptList() {
   }
 
   visiblePrompts.forEach((item, index) => {
-    if (fashionMode) {
-      const card = document.createElement("article");
-      card.className = "prompt-card fashion-card";
-      card.setAttribute("data-prompt-index", String(index));
-      card.classList.toggle("is-selected", selectedPromptIndex === index);
-
-      const image = document.createElement("img");
-      image.className = "fashion-card-image";
-      image.src = getDisplayImages(item)[0] || createFallbackPoster(item.category, item.title);
-      image.alt = `${item.title} look`;
-
-      const body = document.createElement("div");
-      body.className = "fashion-card-body";
-
-      const top = document.createElement("div");
-      top.className = "fashion-card-top";
-
-      const titleNode = document.createElement("h4");
-      titleNode.textContent = item.title;
-      const star = document.createElement("span");
-      star.className = "prompt-card-star";
-      star.textContent = getPromptMeta(item.id).favorite ? "★" : "☆";
-      top.appendChild(titleNode);
-      top.appendChild(star);
-
-      const subtitle = document.createElement("p");
-      subtitle.className = "fashion-card-subtitle";
-      subtitle.textContent = item.tagline || "Tap and try this fashion prompt.";
-
-      const actions = document.createElement("div");
-      actions.className = "prompt-card-actions";
-
-      const openBtn = document.createElement("button");
-      openBtn.type = "button";
-      openBtn.className = "action-btn action-btn-secondary";
-      openBtn.textContent = "View Details";
-      openBtn.addEventListener("click", () => showPromptDetails(item.id));
-
-      const tryBtn = document.createElement("button");
-      tryBtn.type = "button";
-      tryBtn.className = "action-btn";
-      tryBtn.textContent = "Try Look Prompt";
-      tryBtn.addEventListener("click", () => handlePromptSend(item.title, item.prompt));
-
-      const testBtn = document.createElement("button");
-      testBtn.type = "button";
-      testBtn.className = "action-btn action-btn-secondary";
-      testBtn.textContent = "Test Prompt";
-      testBtn.addEventListener("click", () => openTestModal(item));
-
-      actions.appendChild(openBtn);
-      actions.appendChild(tryBtn);
-      actions.appendChild(testBtn);
-
-      body.appendChild(top);
-      body.appendChild(subtitle);
-      body.appendChild(actions);
-      card.appendChild(image);
-      card.appendChild(body);
-      promptGridEl.appendChild(card);
-      return;
-    }
-
-    const card = document.createElement("article");
-    card.className = "prompt-card";
-    card.setAttribute("data-prompt-index", String(index));
-    card.classList.toggle("is-selected", selectedPromptIndex === index);
-    const meta = getPromptMeta(item.id);
-    const markers = [];
-    if (meta.pinned) markers.push("PINNED");
-    if (meta.favorite) markers.push("STARRED");
-    if (item.folder) markers.push(`FOLDER: ${item.folder}`);
-    if (item.tags?.length) markers.push(`TAGS: ${item.tags.join(", ")}`);
-    markers.push(`USED: ${item.usageCount || 0}`);
-    if (item.lastUsedAt) {
-      markers.push(`LAST USED: ${new Date(item.lastUsedAt).toLocaleString()}`);
-    }
-
-    const titleRow = document.createElement("div");
-    titleRow.className = "prompt-card-title-row";
-    const titleNode = document.createElement("h4");
-    titleNode.textContent = item.title;
-    const star = document.createElement("span");
-    star.className = "prompt-card-star";
-    star.textContent = meta.favorite ? "★" : "☆";
-    titleRow.appendChild(titleNode);
-    titleRow.appendChild(star);
-    card.appendChild(titleRow);
-
-    if (item.tagline) {
-      const tagline = document.createElement("p");
-      tagline.className = "prompt-card-tagline";
-      tagline.textContent = item.tagline;
-      card.appendChild(tagline);
-    }
-
-    if (markers.length) {
-      const metaNode = document.createElement("span");
-      metaNode.className = "card-meta";
-      metaNode.textContent = markers.join(" | ");
-      card.appendChild(metaNode);
-    }
-
-    const actions = document.createElement("div");
-    actions.className = "prompt-card-actions";
-    const openBtn = document.createElement("button");
-    openBtn.type = "button";
-    openBtn.className = "action-btn action-btn-secondary";
-    openBtn.textContent = "Open";
-    openBtn.addEventListener("click", () => showPromptDetails(item.id));
-
-    const testBtn = document.createElement("button");
-    testBtn.type = "button";
-    testBtn.className = "action-btn action-btn-secondary";
-    testBtn.textContent = "Test Prompt";
-    testBtn.addEventListener("click", () => openTestModal(item));
-
-    const sendBtn = document.createElement("button");
-    sendBtn.type = "button";
-    sendBtn.className = "action-btn";
-    sendBtn.textContent = "Send";
-    sendBtn.addEventListener("click", () => handlePromptSend(item.title, item.prompt));
-
-    actions.appendChild(openBtn);
-    actions.appendChild(testBtn);
-    actions.appendChild(sendBtn);
-    card.appendChild(actions);
-
-    promptGridEl.appendChild(card);
+    promptGridEl.appendChild(createResultCard(item, index));
   });
 
   if (!visiblePrompts.length) {
     const empty = document.createElement("div");
-    empty.className = "prompt-card";
+    empty.className = "empty-results";
     empty.textContent = "No prompts matched your search.";
     promptGridEl.appendChild(empty);
   }
+}
+function ensureDetailVisualPanel() {
+  let panel = document.getElementById("detailVisualPanel");
+  if (panel) return panel;
+
+  panel = document.createElement("div");
+  panel.id = "detailVisualPanel";
+  panel.className = "detail-visual-panel";
+  panel.innerHTML = `
+    <div class="detail-preview-wrap">
+      <img id="detailPreviewImage" alt="Generated result preview" />
+    </div>
+    <aside class="detail-info-panel">
+      <div class="detail-meta-row" id="detailMetaRow"></div>
+      <p class="detail-copy-label">Prompt behind this result</p>
+    </aside>
+  `;
+  detailViewEl.insertBefore(panel, detailPromptTextEl);
+  panel.querySelector(".detail-info-panel").appendChild(detailPromptTextEl);
+  return panel;
+}
+
+function ensureSimilarResultsSection() {
+  let section = document.getElementById("similarResultsSection");
+  if (section) return section;
+
+  section = document.createElement("section");
+  section.id = "similarResultsSection";
+  section.className = "similar-results-section";
+  section.innerHTML = `
+    <h3 class="screenshots-title">Similar Results</h3>
+    <div class="similar-results-row" id="similarResultsRow"></div>
+  `;
+  screenshotsRowEl.insertAdjacentElement("afterend", section);
+  return section;
+}
+
+function renderSimilarPrompts(item) {
+  const section = ensureSimilarResultsSection();
+  const row = section.querySelector("#similarResultsRow");
+  row.innerHTML = "";
+  const similar = promptData
+    .filter((entry) => entry.id !== item.id && (entry.visualCategory === item.visualCategory || entry.category === item.category))
+    .slice(0, 6);
+
+  section.classList.toggle("hidden", !similar.length);
+  similar.forEach((entry) => {
+    const card = document.createElement("button");
+    card.className = "similar-card";
+    card.type = "button";
+    card.addEventListener("click", () => showPromptDetails(entry.id));
+
+    const img = document.createElement("img");
+    img.src = getDisplayImages(entry)[0] || createFallbackPoster(entry.visualCategory || entry.category, entry.title);
+    img.alt = `${entry.title} similar result`;
+    img.loading = "lazy";
+
+    const label = document.createElement("span");
+    label.textContent = entry.title;
+
+    card.appendChild(img);
+    card.appendChild(label);
+    row.appendChild(card);
+  });
 }
 
 function showPromptDetails(promptId) {
@@ -1050,12 +1694,31 @@ function showPromptDetails(promptId) {
   const itemMeta = getPromptMeta(item.id);
   itemMeta.lastOpenedAt = Date.now();
   savePromptMeta();
+
+  const panel = ensureDetailVisualPanel();
+  const preview = panel.querySelector("#detailPreviewImage");
+  const metaRow = panel.querySelector("#detailMetaRow");
+  const imageSrc = getDisplayImages(item)[0] || createFallbackPoster(item.category, item.title);
+
+  preview.src = imageSrc;
+  preview.alt = `${item.title} generated result`;
+  metaRow.innerHTML = "";
+  [item.category, item.folder, item.testedModel, item.creatorName ? `By ${item.creatorName}` : "", `${item.usageCount || item.copyCount || 0} uses`]
+    .filter(Boolean)
+    .forEach((label) => {
+      const chip = document.createElement("span");
+      chip.textContent = label;
+      metaRow.appendChild(chip);
+    });
+
   detailTitleEl.textContent = item.title;
   detailTaglineEl.textContent = item.tagline || item.category;
   detailPromptTextEl.textContent = item.prompt;
   togglePinBtn.textContent = itemMeta.pinned ? "Unpin" : "Pin";
   toggleFavoriteBtn.textContent = itemMeta.favorite ? "★ Unstar" : "☆ Star";
 
+  const screenshotsTitle = document.querySelector(".screenshots-title");
+  if (screenshotsTitle) screenshotsTitle.textContent = "Response Screenshot Samples";
   screenshotsRowEl.innerHTML = "";
   getDisplayImages(item).slice(0, 5).forEach((src, index) => {
     const img = document.createElement("img");
@@ -1063,14 +1726,15 @@ function showPromptDetails(promptId) {
     img.alt = `${item.title} sample screenshot ${index + 1}`;
     screenshotsRowEl.appendChild(img);
   });
+  renderSimilarPrompts(item);
 
   copyBtn.setAttribute("data-copy-text", item.prompt);
   saveToPromptTyperBtn.setAttribute("data-prompt-title", item.title);
   saveToPromptTyperBtn.setAttribute("data-prompt-content", item.prompt);
   showDetailView();
 }
-
 function showDetailView() {
+
   imagePromptsViewEl.classList.add("hidden");
   adminViewEl.classList.add("hidden");
   promptsPanelEl.classList.add("hidden");
@@ -1115,8 +1779,8 @@ function showImagePromptView(imageKey) {
 }
 
 function showAdminView() {
-  if (!currentSessionUser || String(currentSessionUser.role || "user") !== "admin") {
-    showToast("Admin access only.");
+  if (!currentSessionUser) {
+    showToast("Login required to upload prompts.");
     return;
   }
   heroSectionEl.classList.add("hidden");
@@ -1292,7 +1956,9 @@ function renderImagePromptCards() {
 
 function renderAdminList() {
   adminListEl.innerHTML = "";
-  promptData.forEach((item) => {
+  const isAdmin = String(currentSessionUser?.role || "user") === "admin";
+  const visibleItems = isAdmin ? promptData : promptData.filter((item) => canManagePrompt(item));
+  visibleItems.forEach((item) => {
     const article = document.createElement("article");
     article.className = "admin-item";
 
@@ -1304,9 +1970,10 @@ function renderAdminList() {
 
     const meta = document.createElement("div");
     meta.className = "admin-item-meta";
-    meta.textContent = item.mainImage
+    const ownerText = item.creatorName ? ` | Creator: ${item.creatorName}` : "";
+    meta.textContent = (item.mainImage
       ? item.featuredInSlider ? "Image attached | Slider enabled" : "Image attached | List only"
-      : "No image | List only";
+      : "No image | List only") + ownerText;
 
     const actions = document.createElement("div");
     actions.className = "admin-item-actions";
@@ -1323,14 +1990,22 @@ function renderAdminList() {
     deleteBtn.textContent = "Delete";
     deleteBtn.addEventListener("click", () => deletePrompt(item.id));
 
-    actions.appendChild(editBtn);
-    actions.appendChild(deleteBtn);
+    if (canManagePrompt(item)) {
+      actions.appendChild(editBtn);
+      actions.appendChild(deleteBtn);
+    }
     article.appendChild(title);
     article.appendChild(info);
     article.appendChild(meta);
     article.appendChild(actions);
     adminListEl.appendChild(article);
   });
+  if (!visibleItems.length) {
+    const empty = document.createElement("article");
+    empty.className = "admin-item";
+    empty.textContent = "No uploads yet.";
+    adminListEl.appendChild(empty);
+  }
 }
 
 function renderAll() {
@@ -1363,6 +2038,9 @@ function renderOrganizationFilters() {
 
   folderFilterEl.value = activeFolderFilter;
   tagFilterEl.value = activeTagFilter;
+  if (sortFilterEl) {
+    sortFilterEl.value = activeSortFilter;
+  }
 }
 
 async function fetchWithTimeout(url, options = {}, timeoutMs = netTimeoutMs) {
@@ -1391,7 +2069,84 @@ async function checkPromptTyperBridge() {
   }
 }
 
+function mapCloudPrompt(row) {
+  return normalizePrompt({
+    id: row.id,
+    title: row.title,
+    category: row.category,
+    folder: row.folder || row.category,
+    tags: row.tags || [],
+    tagline: row.description || "",
+    prompt: row.prompt_content,
+    mainImage: row.preview_image_url || "",
+    images: row.preview_image_url ? [row.preview_image_url] : [],
+    featuredInSlider: row.featured,
+    testedModel: row.tested_model || "",
+    aspectRatio: row.aspect_ratio || "",
+    usageCount: row.usage_count || 0,
+    copyCount: row.copy_count || row.usage_count || 0,
+    creatorId: row.creator_id,
+    creatorName: row.creator_name,
+    creatorEmail: row.creator_email,
+    createdAt: row.created_at,
+    updatedAt: row.updated_at
+  }, 0);
+}
+
+function promptToCloudRow(item) {
+  return {
+    id: item.id,
+    title: item.title,
+    description: item.tagline || "",
+    prompt_content: item.prompt,
+    category: item.category || item.visualCategory || "Cinematic",
+    folder: item.folder || item.category || "",
+    tags: item.tags || [],
+    preview_image_url: item.mainImage || item.resultImage || "",
+    featured: Boolean(item.featuredInSlider),
+    tested_model: item.testedModel || item.model || "",
+    aspect_ratio: item.aspectRatio || "",
+    usage_count: Number(item.usageCount || 0),
+    copy_count: Number(item.copyCount || item.usageCount || 0),
+    creator_id: item.creatorId || currentSessionUser?.id,
+    creator_name: item.creatorName || currentSessionUser?.fullName || "User",
+    creator_email: item.creatorEmail || currentSessionUser?.email || "",
+    updated_at: new Date().toISOString()
+  };
+}
+
+async function uploadPromptImageToCloud(file, promptId) {
+  const cloud = getCloudClient();
+  if (!cloud || !file) return "";
+  const ext = String(file.name || "png").split(".").pop() || "png";
+  const path = `${currentSessionUser.id}/${promptId}-${Date.now()}.${ext}`;
+  const { error } = await cloud.storage
+    .from(promptImageBucket)
+    .upload(path, file, { cacheControl: "3600", upsert: true });
+  if (error) throw new Error(error.message || "Image upload failed.");
+  const { data } = cloud.storage.from(promptImageBucket).getPublicUrl(path);
+  return data.publicUrl || "";
+}
+
 async function loadPromptLibrary() {
+  const cloud = getCloudClient();
+  if (cloud) {
+    try {
+      const { data, error } = await cloud
+        .from("prompts")
+        .select("*")
+        .order("updated_at", { ascending: false });
+      if (error) throw error;
+      promptData = Array.isArray(data) && data.length
+        ? data.map(mapCloudPrompt)
+        : fallbackPromptData.map(normalizePrompt);
+      localStorage.setItem(promptLibraryCacheKey, JSON.stringify(promptData));
+      return;
+    } catch (error) {
+      showToast(`Cloud feed unavailable: ${error.message || "using local data"}`);
+    }
+  }
+
   try {
     const cachedRaw = localStorage.getItem(promptLibraryCacheKey);
     const cached = cachedRaw ? JSON.parse(cachedRaw) : null;
@@ -1435,7 +2190,65 @@ function restoreMissingFallbackPrompts() {
   return added;
 }
 
+function removeWeakAndDuplicatePrompts() {
+  const weakIds = new Set(["concept-identification-only-2"]);
+  const filtered = promptData.filter((item) => !weakIds.has(item.id));
+  const seenTitles = new Set();
+  const deduped = [];
+  filtered.forEach((item) => {
+    const key = String(item.title || "").trim().toLowerCase();
+    if (key && seenTitles.has(key)) return;
+    if (key) seenTitles.add(key);
+    deduped.push(item);
+  });
+  const changed = deduped.length !== promptData.length;
+  if (changed) {
+    promptData = deduped;
+  }
+  return changed;
+}
+
+function ensureExpandedPromptCatalog() {
+  const appliedVersion = localStorage.getItem(promptCatalogVersionKey);
+  if (appliedVersion === promptCatalogVersion) {
+    return false;
+  }
+
+  const existingIds = new Set(promptData.map((item) => item.id));
+  let changed = false;
+  expansionPromptData.forEach((raw, index) => {
+    if (existingIds.has(raw.id)) return;
+    promptData.push(normalizePrompt(raw, promptData.length + index));
+    existingIds.add(raw.id);
+    changed = true;
+  });
+
+  if (removeWeakAndDuplicatePrompts()) {
+    changed = true;
+  }
+
+  localStorage.setItem(promptCatalogVersionKey, promptCatalogVersion);
+  return changed;
+}
+
 async function savePromptLibrary() {
+  const cloud = getCloudClient();
+  if (cloud) {
+    try {
+      const rows = promptData
+        .filter((item) => item.creatorId)
+        .map(promptToCloudRow);
+      if (rows.length) {
+        const { error } = await cloud.from("prompts").upsert(rows, { onConflict: "id" });
+        if (error) throw error;
+      }
+      localStorage.setItem(promptLibraryCacheKey, JSON.stringify(promptData));
+      return { bridgeSaved: true, localSaved: true, cloudSaved: true };
+    } catch (error) {
+      throw new Error(error.message || "Cloud save failed.");
+    }
+  }
+
   const requestBody = JSON.stringify({ prompts: promptData });
   let bridgeSaved = false;
   let bridgeError = "";
@@ -1870,9 +2683,15 @@ function setupHeroSlider() {
 
 copyBtn.addEventListener("click", () => {
   const text = copyBtn.getAttribute("data-copy-text") || "";
-  navigator.clipboard.writeText(text).then(() => {
+  copyTextToClipboard(text).then((copied) => {
+    if (copied && currentDetailPrompt) {
+      currentDetailPrompt.copyCount = Number(currentDetailPrompt.copyCount || currentDetailPrompt.usageCount || 0) + 1;
+      currentDetailPrompt.usageCount = currentDetailPrompt.copyCount;
+      savePromptLibrary().catch(() => {});
+    }
     const oldText = copyBtn.textContent;
-    copyBtn.textContent = "Copied";
+    copyBtn.textContent = copied ? "Copied" : "Copy Failed";
+    renderPromptList();
     setTimeout(() => {
       copyBtn.textContent = oldText;
     }, 1400);
@@ -1949,6 +2768,11 @@ folderFilterEl?.addEventListener("change", () => {
 
 tagFilterEl?.addEventListener("change", () => {
   activeTagFilter = tagFilterEl.value;
+  renderPromptList();
+});
+
+sortFilterEl?.addEventListener("change", () => {
+  activeSortFilter = sortFilterEl.value || "smart";
   renderPromptList();
 });
 
@@ -2109,6 +2933,8 @@ adminForm.addEventListener("submit", async (event) => {
     versions: nextVersions.slice(0, 5),
     usageCount: Number(existing?.usageCount || 0),
     lastUsedAt: Number(existing?.lastUsedAt || 0),
+    testedModel: String(existing?.testedModel || ""),
+    updatedAt: Date.now(),
   }, 0);
 
   const existingIndex = promptData.findIndex((entry) => entry.id === id);
@@ -2226,8 +3052,9 @@ window.addEventListener("resize", () => {
   loadPromptMeta();
   loadAiLaunchers();
   await loadPromptLibrary();
+  const catalogChanged = ensureExpandedPromptCatalog();
   const heroSeedChanged = ensureHeroSeedPrompts();
-  if (heroSeedChanged) {
+  if (catalogChanged || heroSeedChanged) {
     try {
       await savePromptLibrary();
     } catch (_error) {
@@ -2247,3 +3074,12 @@ window.addEventListener("resize", () => {
     showAdminView();
   }
 })();
+
+
+
+
+
+
+
+
+

@@ -38,9 +38,10 @@
     </section>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../supabase-config.js"></script>
   <script src="../auth.js"></script>
   <script>
-    // LOCAL DEMO ONLY
     const auth = window.PromptBankAuth;
     const form = document.getElementById("registerForm");
     const fullNameEl = document.getElementById("fullName");
@@ -84,7 +85,7 @@
       });
     });
 
-    form.addEventListener("submit", (event) => {
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       const validationError = validateForm();
       if (validationError) {
@@ -92,7 +93,7 @@
         return;
       }
       try {
-        auth.registerUser({
+        await auth.registerUser({
           fullName: fullNameEl.value,
           email: emailEl.value,
           password: passwordEl.value,

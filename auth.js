@@ -1,8 +1,19 @@
-// LOCAL DEMO ONLY: Client-side auth for localhost/file usage.
+// Supabase-backed auth with local demo fallback.
 (function attachPromptBankAuth(global) {
   const usersKey = "prompt_bank_users_v1";
   const sessionKey = "prompt_bank_session_v1";
   const postLoginToastKey = "prompt_bank_post_login_toast_v1";
+  const cfg = global.PROMPT_BANK_SUPABASE || {};
+  const supabaseReady = Boolean(
+    global.supabase &&
+    cfg.url &&
+    cfg.anonKey &&
+    !String(cfg.url).includes("YOUR_PROJECT_REF") &&
+    !String(cfg.anonKey).includes("YOUR_SUPABASE_ANON_KEY")
+  );
+  const cloud = supabaseReady
+    ? global.supabase.createClient(cfg.url, cfg.anonKey)
+    : null;
 
   const demoUsers = [
     {
@@ -98,9 +109,10 @@
 
   function logout() {
     localStorage.removeItem(sessionKey);
+    if (cloud) cloud.auth.signOut().catch(() => {});
   }
 
-  function registerUser(payload) {
+  async function registerUser(payload) {
     const fullName = String(payload?.fullName || "").trim();
     const email = normalizeEmail(payload?.email);
     const password = String(payload?.password || "");
@@ -109,6 +121,32 @@
     if (!fullName) throw new Error("Full name is required.");
     if (!email || !/^\S+@\S+\.\S+$/.test(email)) throw new Error("Enter a valid email address.");
     if (password.length < 6) throw new Error("Password must be at least 6 characters.");
+
+    if (cloud) {
+      const { data, error } = await cloud.auth.signUp({
+        email,
+        password,
+        options: { data: { full_name: fullName, mobile } }
+      });
+      if (error) throw new Error(error.message || "Signup failed.");
+      const user = data.user;
+      if (!user) throw new Error("Signup failed.");
+      const profile = {
+        id: user.id,
+        full_name: fullName,
+        email,
+        mobile,
+        role: "user"
+      };
+      await cloud.from("profiles").upsert(profile, { onConflict: "id" });
+      return setSessionUser({
+        id: user.id,
+        fullName,
+        email,
+        mobile,
+        role: "user"
+      });
+    }
 
     const users = getUsers();
     if (users.some((item) => normalizeEmail(item.email) === email)) {
@@ -129,16 +167,51 @@
     return setSessionUser(user);
   }
 
-  function loginUser(emailInput, passwordInput) {
+  async function loginUser(emailInput, passwordInput) {
     const email = normalizeEmail(emailInput);
     const password = String(passwordInput || "");
     if (!email || !password) throw new Error("Email and password are required.");
+
+    if (cloud) {
+      const { data, error } = await cloud.auth.signInWithPassword({ email, password });
+      if (error || !data.user) throw new Error(error?.message || "Invalid email or password.");
+      const { data: profile } = await cloud
+        .from("profiles")
+        .select("*")
+        .eq("id", data.user.id)
+        .single();
+      return setSessionUser({
+        id: data.user.id,
+        fullName: profile?.full_name || data.user.user_metadata?.full_name || data.user.email || "User",
+        email: data.user.email,
+        mobile: profile?.mobile || "",
+        role: profile?.role || "user"
+      });
+    }
 
     const user = getUsers().find((item) => normalizeEmail(item.email) === email);
     if (!user || String(user.password) !== password) {
       throw new Error("Invalid email or password.");
     }
     return setSessionUser(user);
+  }
+
+  async function refreshCloudSession() {
+    if (!cloud) return getSessionUser();
+    const { data } = await cloud.auth.getUser();
+    if (!data?.user) return getSessionUser();
+    const { data: profile } = await cloud
+      .from("profiles")
+      .select("*")
+      .eq("id", data.user.id)
+      .single();
+    return setSessionUser({
+      id: data.user.id,
+      fullName: profile?.full_name || data.user.user_metadata?.full_name || data.user.email || "User",
+      email: data.user.email,
+      mobile: profile?.mobile || "",
+      role: profile?.role || "user"
+    });
   }
 
   function requireAuth(options = {}) {
@@ -173,5 +246,9 @@
     appPath,
     setPostLoginToast,
     takePostLoginToast
+    ,
+    isCloudEnabled: () => Boolean(cloud),
+    getSupabaseClient: () => cloud,
+    refreshCloudSession
   };
 })(window);
