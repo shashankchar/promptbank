@@ -1892,5 +1892,599 @@
     "testedModel": "Midjourney 6",
     "sourceUrl": "https://prompthero.com/prompt/e9eea831c6e-midjourney-6-wwwgraytheorystudiocom-fashion-editorial-photography-front-shot-full-body-professional-korean-male-model-shot-with-hasselblad-x2d-100c-xcd-90mm-f25-lens",
     "resultImage": "https://cdn.prompthero.com/x82wr5tjyoa4ge6tqw1wwysxtojo-midjourney-6-wwwgraytheorystudiocom-fashion-editorial-photography-front-shot-full-body-professional-korean-male-model-shot-with-hasselblad-x2d-100c-xcd-90mm-f25-lens.png"
+  },
+  {
+    "id": "local-0-prompt",
+    "title": "Premium Watch Poster Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0.avif.",
+    "prompt": "Create a premium watch product poster matching the reference image: a luxury wristwatch hero shot on a deep green editorial background, refined typography, dramatic side lighting, glossy reflections, expensive magazine-ad composition, sharp product details, realistic shadows, cinematic commercial finish.",
+    "image": "0.avif",
+    "images": [
+      "0.avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-1-prompt",
+    "title": "Cinematic Urban Action Prompt",
+    "category": "Cinematic",
+    "tag": "Cinematic",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 1.avif.",
+    "prompt": "Create a cinematic urban action scene matching the reference image: masked riders moving through a moody city tunnel, blue-black lighting, wet concrete reflections, motion blur, tense film-still atmosphere, high contrast, realistic grading, dramatic depth.",
+    "image": "1.avif",
+    "images": [
+      "1.avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-1-prompt",
+    "title": "Dark Futuristic Fashion Poster Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (1).avif.",
+    "prompt": "Create a dark futuristic fashion poster matching the reference image: full-body streetwear model in glossy black styling, aggressive editorial lighting, vertical poster layout, smoke and shadow, premium typography, high-fashion cyber mood, realistic texture detail.",
+    "image": "0 (1).avif",
+    "images": [
+      "0 (1).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-2-prompt",
+    "title": "Dual Movie Poster Collage Prompt",
+    "category": "Cinematic",
+    "tag": "Cinematic",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (2).avif.",
+    "prompt": "Create a dual movie poster collage matching the reference image: two dark cinematic posters side by side, gritty title treatment, dramatic character silhouettes, black and steel-blue palette, blockbuster key art lighting, realistic film poster composition.",
+    "image": "0 (2).avif",
+    "images": [
+      "0 (2).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-3-prompt",
+    "title": "Orange Sneaker Campaign Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (3).avif.",
+    "prompt": "Create an orange sneaker advertising poster matching the reference image: athletic shoe as the hero product, bold orange background, energetic fashion campaign styling, crisp studio light, dynamic layout, high-end streetwear typography, realistic product detail.",
+    "image": "0 (3).avif",
+    "images": [
+      "0 (3).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-4-prompt",
+    "title": "Mango Editorial Fashion Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (4).avif.",
+    "prompt": "Create a luxury fashion editorial matching the reference image: female model in brown outerwear and black sunglasses, clean studio composition, understated brand typography, warm neutral styling, realistic skin and fabric detail, magazine campaign finish.",
+    "image": "0 (4).avif",
+    "images": [
+      "0 (4).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-5-prompt",
+    "title": "Rainforest Bottle Product Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (5).avif.",
+    "prompt": "Create a rainforest product advertisement matching the reference image: slim red cosmetic or fragrance bottle placed in lush wet greenery, moss, vines, soft mist, natural highlights, premium botanical campaign mood, crisp label detail.",
+    "image": "0 (5).avif",
+    "images": [
+      "0 (5).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-6-prompt",
+    "title": "Phone Fashion Ad Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (6).avif.",
+    "prompt": "Create a futuristic phone fashion advertisement matching the reference image: stylish model holding a smartphone close to camera, black sunglasses, cool editorial lighting, dark luxury background, glossy product focus, hyper-real commercial finish.",
+    "image": "0 (6).avif",
+    "images": [
+      "0 (6).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-7-prompt",
+    "title": "Green Luxury Editorial Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (7).avif.",
+    "prompt": "Create a green luxury editorial poster matching the reference image: ornate botanical background, premium serif typography, mysterious fashion subject, emerald and gold palette, layered magazine cover composition, cinematic realism.",
+    "image": "0 (7).avif",
+    "images": [
+      "0 (7).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-8-prompt",
+    "title": "Premium T-Shirt Poster Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (8).avif.",
+    "prompt": "Create a premium apparel product poster matching the reference image: beige t-shirt centered as a clean hero product, minimal luxury retail layout, bold premium typography, soft studio shadows, crisp garment texture, polished catalog finish.",
+    "image": "0 (8).avif",
+    "images": [
+      "0 (8).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-9-prompt",
+    "title": "Tropical Beverage Campaign Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (9).avif.",
+    "prompt": "Create a tropical beverage product campaign matching the reference image: colorful drink bottle surrounded by citrus, flowers, ice, bright daylight, sparkling condensation, beach-commercial energy, detailed packaging and vibrant composition.",
+    "image": "0 (9).avif",
+    "images": [
+      "0 (9).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-10-prompt",
+    "title": "Fresh Drink Lifestyle Ad Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (10).avif.",
+    "prompt": "Create a fresh beverage lifestyle advertisement matching the reference image: pouch or bottle drink packaging with smiling lifestyle model, bright grocery campaign colors, fruit accents, playful composition, clean readable brand layout, realistic commercial lighting.",
+    "image": "0 (10).avif",
+    "images": [
+      "0 (10).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-11-prompt",
+    "title": "Jungle Cosmetic Product Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (11).avif.",
+    "prompt": "Create a jungle cosmetic product hero image matching the reference: elegant white product bottle on a rock in dense tropical foliage, rain droplets, soft natural backlight, premium skincare campaign realism, sharp packshot detail.",
+    "image": "0 (11).avif",
+    "images": [
+      "0 (11).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-12-prompt",
+    "title": "Love Sneaker Poster Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (12).avif.",
+    "prompt": "Create a sneaker poster matching the reference image: white sneaker suspended or staged in a dramatic black scene, bold LOVE typography, urban fashion campaign mood, strong rim light, gritty texture, high contrast commercial finish.",
+    "image": "0 (12).avif",
+    "images": [
+      "0 (12).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-13-prompt",
+    "title": "Ornate Pirate Poster Prompt",
+    "category": "Cinematic",
+    "tag": "Cinematic",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (13).avif.",
+    "prompt": "Create an ornate fantasy pirate poster matching the reference image: decorative green-and-gold frame, pirate treasure mood, cinematic title typography, magical particles, antique illustration texture mixed with realistic poster lighting.",
+    "image": "0 (13).avif",
+    "images": [
+      "0 (13).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-14-prompt",
+    "title": "Orange Couple Fashion Ad Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (14).avif.",
+    "prompt": "Create an orange fashion advertisement matching the reference image: two stylish models posed in clean studio lighting, bold orange background blocks, modern editorial layout, premium clothing campaign typography, realistic fabric detail.",
+    "image": "0 (14).avif",
+    "images": [
+      "0 (14).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-15-prompt",
+    "title": "Rust Editorial Fashion Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (15).avif.",
+    "prompt": "Create a rust-toned fashion editorial poster matching the reference image: model in sunglasses and draped clothing, warm earthy palette, magazine cover composition, bold vertical typography, realistic skin texture, luxe campaign finish.",
+    "image": "0 (15).avif",
+    "images": [
+      "0 (15).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-16-prompt",
+    "title": "Street Poster Collage Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (16).avif.",
+    "prompt": "Create a streetwear poster collage matching the reference image: male model layered with graphic stickers and bold magazine text, black-red-white palette, urban editorial design, flash photography feel, detailed print texture.",
+    "image": "0 (16).avif",
+    "images": [
+      "0 (16).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-17-prompt",
+    "title": "Pop Fashion Contact Sheet Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (17).avif.",
+    "prompt": "Create a pop fashion contact-sheet poster matching the reference image: multiple colorful panels featuring a model and outfit variations, primary color blocks, playful editorial layout, clean print design, sharp studio photography.",
+    "image": "0 (17).avif",
+    "images": [
+      "0 (17).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-18-prompt",
+    "title": "Neo Tokyo Anime Fashion Prompt",
+    "category": "Anime",
+    "tag": "Anime",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (18).avif.",
+    "prompt": "Create a Neo Tokyo anime fashion poster matching the reference image: stylish female character, red and white Japanese magazine layout, cyber streetwear energy, bold typography, high detail anime rendering, glossy editorial print finish.",
+    "image": "0 (18).avif",
+    "images": [
+      "0 (18).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-19-prompt",
+    "title": "Motion Fashion Street Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (19).avif.",
+    "prompt": "Create a motion-blur street fashion shot matching the reference image: model seated or posed near a car in a fast urban scene, orange-green color trails, cinematic panning blur, fashionable outfit, realistic editorial grading.",
+    "image": "0 (19).avif",
+    "images": [
+      "0 (19).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-20-prompt",
+    "title": "Cyberpunk Portrait Prompt",
+    "category": "Anime",
+    "tag": "Anime",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (20).avif.",
+    "prompt": "Create a cyberpunk portrait matching the reference image: futuristic female character with glowing blue digital environment, neon reflections, sharp face detail, sci-fi fashion styling, cinematic lighting, high-detail anime-real hybrid finish.",
+    "image": "0 (20).avif",
+    "images": [
+      "0 (20).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-21-prompt",
+    "title": "Black White Fashion Portrait Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (21).avif.",
+    "prompt": "Create a black-and-white fashion portrait matching the reference image: stylish subject in sunglasses and layered outfit, dramatic monochrome lighting, editorial magazine mood, grainy film texture, confident pose, sharp details.",
+    "image": "0 (21).avif",
+    "images": [
+      "0 (21).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-22-prompt",
+    "title": "Identity Grid Portrait Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (22).avif.",
+    "prompt": "Create a repeated identity-grid portrait matching the reference image: multiple passport-style headshots of the same model, sunglasses variations, clean editorial grid, neutral background, fashion lookbook precision, realistic studio lighting.",
+    "image": "0 (22).avif",
+    "images": [
+      "0 (22).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-23-prompt",
+    "title": "Forest Light Leak Portrait Prompt",
+    "category": "Cinematic",
+    "tag": "Cinematic",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (23).avif.",
+    "prompt": "Create a cinematic forest portrait matching the reference image: female subject standing in misty trees, vertical light leak, soft teal-orange grade, dreamy film still atmosphere, realistic depth and natural backlight.",
+    "image": "0 (23).avif",
+    "images": [
+      "0 (23).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-24-prompt",
+    "title": "Urban Couple Film Still Prompt",
+    "category": "Cinematic",
+    "tag": "Cinematic",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (24).avif.",
+    "prompt": "Create an urban couple film still matching the reference image: two stylish people walking through a bright city passage, blurred architecture, soft cinematic backlight, elegant editorial realism, documentary fashion mood.",
+    "image": "0 (24).avif",
+    "images": [
+      "0 (24).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-25-prompt",
+    "title": "Minimal Sunglasses Portrait Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (25).avif.",
+    "prompt": "Create a minimal high-fashion sunglasses portrait matching the reference image: bald model in black styling, gold futuristic eyewear, dark studio background, clean luxury campaign lighting, realistic skin and fabric texture.",
+    "image": "0 (25).avif",
+    "images": [
+      "0 (25).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-26-prompt",
+    "title": "Wide Angle Snow Fashion Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (26).avif.",
+    "prompt": "Create a wide-angle snow fashion editorial matching the reference image: model standing on bright winter street, oversized hat or sculptural styling, crisp white environment, minimal composition, realistic daylight, magazine fashion mood.",
+    "image": "0 (26).avif",
+    "images": [
+      "0 (26).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-27-prompt",
+    "title": "Red Action Movie Poster Prompt",
+    "category": "Cinematic",
+    "tag": "Cinematic",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (27).avif.",
+    "prompt": "Create a red action movie poster matching the reference image: intense hero character, explosive background, bold distressed typography, dynamic diagonal composition, gritty cinematic lighting, blockbuster poster finish.",
+    "image": "0 (27).avif",
+    "images": [
+      "0 (27).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-28-prompt",
+    "title": "Blue Vision Product Poster Prompt",
+    "category": "Product Photography",
+    "tag": "Product Photography",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (28).avif.",
+    "prompt": "Create a blue futuristic product poster matching the reference image: sleek chair or tech object as hero, giant VISION typography, glossy blue studio environment, premium concept design, clean reflections, commercial realism.",
+    "image": "0 (28).avif",
+    "images": [
+      "0 (28).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-29-prompt",
+    "title": "Automotive Impact Poster Prompt",
+    "category": "Cars",
+    "tag": "Cars",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (29).avif.",
+    "prompt": "Create an automotive impact poster matching the reference image: modified car in dramatic motion, sparks or debris, dark action background, bold movie-style composition, realistic metal reflections, high-energy racing poster look.",
+    "image": "0 (29).avif",
+    "images": [
+      "0 (29).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "local-0-30-prompt",
+    "title": "Cyber Streetwear Poster Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Local Assets",
+    "description": "Prompt card generated for the local reference image 0 (30).avif.",
+    "prompt": "Create a cyber streetwear poster matching the reference image: neon-lit male model in layered fashion, purple and electric color accents, gritty urban poster design, bold typography, cinematic editorial photography.",
+    "image": "0 (30).avif",
+    "images": [
+      "0 (30).avif"
+    ],
+    "sourceUrl": "",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "meigen-community-1bf67250-7d0b-4525-a910-a23a2c8a7ec4",
+    "title": "Community Meigen Editorial Prompt",
+    "category": "Fashion",
+    "tag": "Fashion",
+    "folder": "Meigen",
+    "description": "Prompt extracted from Meigen community prompt page and paired with the downloaded local image.",
+    "prompt": "Create a highly detailed editorial image matching the reference, with premium lighting, realistic textures, polished composition, and cinematic visual style.",
+    "image": "community_1bf67250-7d0b-4525-a910-a23a2c8a7ec4.avif",
+    "images": [
+      "community_1bf67250-7d0b-4525-a910-a23a2c8a7ec4.avif"
+    ],
+    "sourceUrl": "https://www.meigen.ai/prompt/community_1bf67250-7d0b-4525-a910-a23a2c8a7ec4",
+    "isFavorite": false,
+    "isPinned": false,
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z"
   }
 ]
